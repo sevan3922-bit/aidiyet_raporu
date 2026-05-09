@@ -88,6 +88,74 @@ body.content-open .hero{display:none!important;}
   .video-card .muted{font-size:13px;color:#64748b}
 }
 
+
+/* Yerel MP4 video düzeni - Drive/YouTube yok */
+.nav-link[data-target="video-galeri"]{
+  background:linear-gradient(135deg,#dc2626,#991b1b);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 10px 24px rgba(220,38,38,.22);
+  margin-bottom:12px;
+}
+.nav-link[data-target="video-galeri"] small{color:#fee2e2}
+.nav-link[data-target="video-galeri"]::after{
+  content:"Yeni";
+  float:right;
+  background:#fff;
+  color:#991b1b;
+  font-size:11px;
+  font-weight:900;
+  padding:2px 8px;
+  border-radius:999px;
+  margin-top:-26px;
+}
+.local-video-note{
+  background:#ecfdf5;
+  border:1px solid #86efac;
+  color:#166534;
+  border-radius:16px;
+  padding:14px;
+  margin:14px 0;
+  font-weight:800;
+}
+.video-frame{display:block!important}
+.video-frame video{
+  width:100%;
+  height:100%;
+  display:block;
+  background:#000;
+  border:0;
+}
+.video-card .muted{font-size:13px}
+@media (max-width:768px){
+  .video-frame{display:block!important}
+  .video-card{padding:14px}
+}
+
+
+/* Ana sayfa kapak düzeni */
+.nav-link[data-target="ana-sayfa"]{
+  background:linear-gradient(135deg,#16a34a,#166534);
+  color:#fff;
+  border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 8px 20px rgba(22,101,52,.20);
+}
+.nav-link[data-target="ana-sayfa"] small{color:#dcfce7}
+.home-cover{
+  background:linear-gradient(180deg,#ffffff,#f8fafc);
+}
+.home-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.home-btn{border:0;border-radius:14px;padding:13px 18px;font-weight:900;cursor:pointer;background:#1e3a8a;color:#fff;box-shadow:0 8px 20px rgba(30,58,138,.18)}
+.home-btn.video{background:linear-gradient(135deg,#dc2626,#991b1b)}
+.home-btn.stats{background:#334155}
+.home-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:20px}
+.home-card{background:#f8fafc;border:1px solid var(--line);border-radius:18px;padding:18px}
+.home-card strong{display:block;font-size:26px;color:#1e3a8a;margin-bottom:4px}
+.home-card span{color:#64748b;font-weight:700}
+.home-summary{font-size:17px;max-width:920px}
+.top-home-btn{border:0;border-radius:12px;background:#16a34a;color:#fff;font-weight:900;padding:10px 12px;cursor:pointer;white-space:nowrap}
+@media(max-width:900px){.home-actions{display:grid;grid-template-columns:1fr}.home-btn{width:100%}.top-home-btn{padding:10px}.topbar-title{display:none}}
+
 </style>
 </head>
 <body>
@@ -98,7 +166,7 @@ body.content-open .hero{display:none!important;}
 <h1>Bozyaka Şehit Fethi Bey Anadolu Lisesi</h1>
 <p>Aidiyet Duygusunu Geliştirmeye Yönelik Çalışma Raporu</p>
 </div>
-<nav><div class="video-menu-title">Video Alanı</div><button class="nav-link" data-target="video-galeri"><span>🎬 Video Galeri</span><small>Google Drive videoları site içinde açılır</small></button><button class="nav-link" data-target="istatistik"><span>İstatistik ve Grafikler</span><small>Öğrenci dağılımı ve aidiyet göstergeleri</small></button><button class="nav-link" data-target="sayfa-01"><span>Rapor Konusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-02"><span>1. Raporun Amacı</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-03"><span>2. Çalışmanın Gerekçesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-04"><span>2.1. Rehberlik Açısından Gerekçenin Önemi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-05"><span>Başarıların görünür kılınması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-06"><span>3.1. Yöntemin Sınırları ve Güçlü Yanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-07"><span>5. Elde Edilen Genel Bulgular</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-08"><span>5.1. Öne Çıkan Değerlendirmeler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-09"><span>6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-10"><span>6.3. Sportif Etkinlikler ve Okulu Temsil</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-11"><span>6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-12"><span>Sanatsal üretim ve bireysel yetenek görünürlüğü</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-13"><span>6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-14"><span>Online satranç turnuvası duyurusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-15"><span>8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-16"><span>10. Rehberlik Açısından Güçlü Yönler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-17"><span>11. Geliştirilmesi Gereken Alanlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-18"><span>11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-19"><span>12. Önerilen Yeni Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-20"><span>12.1. Yeni Çalışmaların Uygulama İlkeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-21"><span>13. Sonuç ve Genel Değerlendirme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-22"><span>13.1. Genel Değerlendirme Maddeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-23"><span>15. Kaynak / Dayanak</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-24"><span>15.1. Dayanak Olarak Kullanılan Kanıtlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-25"><span>16.1. Veri Özeti ve Kapsam</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-26"><span>16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-27"><span>16.5. Rehberlik Açısından Pozitif Etki Alanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-28"><span>16.7. Gelişim Alanları ve Riskli Noktalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-29"><span>16.9. Karar Maddeleri</span><small>Rapor bölümü</small></button></nav>
+<nav><button class="nav-link" data-target="ana-sayfa"><span>🏠 Ana Sayfa</span><small>Kapak ve kısa özet</small></button><div class="video-menu-title">Video Alanı</div><button class="nav-link" data-target="video-galeri"><span>🎬 Video Galeri</span><small>MP4 videolar telefonda doğrudan açılır</small></button><button class="nav-link" data-target="istatistik"><span>İstatistik ve Grafikler</span><small>Öğrenci dağılımı ve aidiyet göstergeleri</small></button><button class="nav-link" data-target="sayfa-01"><span>Rapor Konusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-02"><span>1. Raporun Amacı</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-03"><span>2. Çalışmanın Gerekçesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-04"><span>2.1. Rehberlik Açısından Gerekçenin Önemi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-05"><span>Başarıların görünür kılınması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-06"><span>3.1. Yöntemin Sınırları ve Güçlü Yanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-07"><span>5. Elde Edilen Genel Bulgular</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-08"><span>5.1. Öne Çıkan Değerlendirmeler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-09"><span>6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-10"><span>6.3. Sportif Etkinlikler ve Okulu Temsil</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-11"><span>6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-12"><span>Sanatsal üretim ve bireysel yetenek görünürlüğü</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-13"><span>6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-14"><span>Online satranç turnuvası duyurusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-15"><span>8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-16"><span>10. Rehberlik Açısından Güçlü Yönler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-17"><span>11. Geliştirilmesi Gereken Alanlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-18"><span>11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-19"><span>12. Önerilen Yeni Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-20"><span>12.1. Yeni Çalışmaların Uygulama İlkeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-21"><span>13. Sonuç ve Genel Değerlendirme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-22"><span>13.1. Genel Değerlendirme Maddeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-23"><span>15. Kaynak / Dayanak</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-24"><span>15.1. Dayanak Olarak Kullanılan Kanıtlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-25"><span>16.1. Veri Özeti ve Kapsam</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-26"><span>16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-27"><span>16.5. Rehberlik Açısından Pozitif Etki Alanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-28"><span>16.7. Gelişim Alanları ve Riskli Noktalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-29"><span>16.9. Karar Maddeleri</span><small>Rapor bölümü</small></button></nav>
 <div class="download-box">
 <p style="margin:0 0 10px;color:#cbd5e1;font-size:13px">Orijinal rapor dosyası da pakete eklendi.</p>
 <a href="docs/aidiyet_raporu.pdf" rel="noopener" target="_blank">PDF'yi Aç</a>
@@ -107,8 +175,9 @@ body.content-open .hero{display:none!important;}
 <main class="main">
 <div class="topbar">
 <button class="menu-btn">☰ Menü</button>
+<button class="top-home-btn" onclick="showSection('ana-sayfa')">🏠 Ana Sayfa</button>
 <div class="topbar-title">Bölüm Menüsü</div><div class="prepared-inline">Hazırlayan: Cenk Kurt - Celal Paçal / Rehberlik Servisi</div><div class="video-top-buttons"><button class="video-top-btn" onclick="showSection('video-galeri')">🎬 Video Galeri</button></div>
-<select class="jump-mobile" id="mobileSelect"><option value="video-galeri">🎬 Video Galeri</option><option value="istatistik">İstatistik ve Grafikler</option><option value="sayfa-01">Rapor Konusu</option><option value="sayfa-02">1. Raporun Amacı</option><option value="sayfa-03">2. Çalışmanın Gerekçesi</option><option value="sayfa-04">2.1. Rehberlik Açısından Gerekçenin Önemi</option><option value="sayfa-05">Başarıların görünür kılınması</option><option value="sayfa-06">3.1. Yöntemin Sınırları ve Güçlü Yanları</option><option value="sayfa-07">5. Elde Edilen Genel Bulgular</option><option value="sayfa-08">5.1. Öne Çıkan Değerlendirmeler</option><option value="sayfa-09">6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</option><option value="sayfa-10">6.3. Sportif Etkinlikler ve Okulu Temsil</option><option value="sayfa-11">6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</option><option value="sayfa-12">Sanatsal üretim ve bireysel yetenek görünürlüğü</option><option value="sayfa-13">6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</option><option value="sayfa-14">Online satranç turnuvası duyurusu</option><option value="sayfa-15">8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</option><option value="sayfa-16">10. Rehberlik Açısından Güçlü Yönler</option><option value="sayfa-17">11. Geliştirilmesi Gereken Alanlar</option><option value="sayfa-18">11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</option><option value="sayfa-19">12. Önerilen Yeni Çalışmalar</option><option value="sayfa-20">12.1. Yeni Çalışmaların Uygulama İlkeleri</option><option value="sayfa-21">13. Sonuç ve Genel Değerlendirme</option><option value="sayfa-22">13.1. Genel Değerlendirme Maddeleri</option><option value="sayfa-23">15. Kaynak / Dayanak</option><option value="sayfa-24">15.1. Dayanak Olarak Kullanılan Kanıtlar</option><option value="sayfa-25">16.1. Veri Özeti ve Kapsam</option><option value="sayfa-26">16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</option><option value="sayfa-27">16.5. Rehberlik Açısından Pozitif Etki Alanları</option><option value="sayfa-28">16.7. Gelişim Alanları ve Riskli Noktalar</option><option value="sayfa-29">16.9. Karar Maddeleri</option></select>
+<select class="jump-mobile" id="mobileSelect"><option value="ana-sayfa">🏠 Ana Sayfa</option><option value="video-galeri">🎬 Video Galeri</option><option value="istatistik">İstatistik ve Grafikler</option><option value="sayfa-01">Rapor Konusu</option><option value="sayfa-02">1. Raporun Amacı</option><option value="sayfa-03">2. Çalışmanın Gerekçesi</option><option value="sayfa-04">2.1. Rehberlik Açısından Gerekçenin Önemi</option><option value="sayfa-05">Başarıların görünür kılınması</option><option value="sayfa-06">3.1. Yöntemin Sınırları ve Güçlü Yanları</option><option value="sayfa-07">5. Elde Edilen Genel Bulgular</option><option value="sayfa-08">5.1. Öne Çıkan Değerlendirmeler</option><option value="sayfa-09">6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</option><option value="sayfa-10">6.3. Sportif Etkinlikler ve Okulu Temsil</option><option value="sayfa-11">6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</option><option value="sayfa-12">Sanatsal üretim ve bireysel yetenek görünürlüğü</option><option value="sayfa-13">6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</option><option value="sayfa-14">Online satranç turnuvası duyurusu</option><option value="sayfa-15">8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</option><option value="sayfa-16">10. Rehberlik Açısından Güçlü Yönler</option><option value="sayfa-17">11. Geliştirilmesi Gereken Alanlar</option><option value="sayfa-18">11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</option><option value="sayfa-19">12. Önerilen Yeni Çalışmalar</option><option value="sayfa-20">12.1. Yeni Çalışmaların Uygulama İlkeleri</option><option value="sayfa-21">13. Sonuç ve Genel Değerlendirme</option><option value="sayfa-22">13.1. Genel Değerlendirme Maddeleri</option><option value="sayfa-23">15. Kaynak / Dayanak</option><option value="sayfa-24">15.1. Dayanak Olarak Kullanılan Kanıtlar</option><option value="sayfa-25">16.1. Veri Özeti ve Kapsam</option><option value="sayfa-26">16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</option><option value="sayfa-27">16.5. Rehberlik Açısından Pozitif Etki Alanları</option><option value="sayfa-28">16.7. Gelişim Alanları ve Riskli Noktalar</option><option value="sayfa-29">16.9. Karar Maddeleri</option></select>
 </div>
 <section class="hero">
 <h2>2025-2026 Eğitim Öğretim Yılı Aidiyet Raporu</h2>
@@ -122,82 +191,60 @@ body.content-open .hero{display:none!important;}
 </section>
 <div class="wrap">
 
+<article class="content-section home-cover" id="ana-sayfa">
+  <div class="section-head">
+    <span class="page-badge">Ana Sayfa</span>
+    <h2>Aidiyet Duygusunu Geliştirmeye Yönelik Çalışma Raporu</h2>
+  </div>
+  <p class="home-summary">
+    Bozyaka Şehit Fethi Bey Anadolu Lisesinde öğrencilerin okul aidiyetini, sınıf bağlılığını, akran ilişkilerini ve okul kültürüne katılımını güçlendirmek amacıyla yürütülen çalışmaların web sunumudur.
+  </p>
+  <div class="home-actions">
+    <button class="home-btn" onclick="showSection('sayfa-01')">Raporu İncele</button>
+    <button class="home-btn video" onclick="showSection('video-galeri')">🎬 Video Galeriye Git</button>
+    <button class="home-btn stats" onclick="showSection('istatistik')">📊 İstatistik ve Grafikler</button>
+  </div>
+  <div class="home-card-grid">
+    <div class="home-card"><strong>29</strong><span>Rapor sayfası</span></div>
+    <div class="home-card"><strong>55</strong><span>Etkinlik fotoğrafı</span></div>
+    <div class="home-card"><strong>4</strong><span>Yerel MP4 video</span></div>
+    <div class="home-card"><strong>772</strong><span>Öğrenci kapsamı</span></div>
+  </div>
+</article>
+
 <article class="content-section" id="video-galeri">
 <div class="section-head">
-<span class="page-badge">Google Drive Video Alanı</span>
+<span class="page-badge">Video Alanı</span>
 <h2>Video Galeri</h2>
 </div>
-<p>Bu bölümde Google Drive'a yüklenen okul videoları yer alır. Bilgisayarda video kartlarının içinde oynar. Telefonda Google Drive gömülü oynatıcı hata verebildiği için videolar <strong>Telefonda Aç</strong> düğmesiyle yeni sekmede açılır.</p>
-<div class="video-note">Önemli: Google Drive videoları mobil tarayıcı içinde gömülü oynatıldığında bazen “Beklenmeyen hata” verebilir. Bu nedenle mobilde iframe gizlendi; <strong>Telefonda Aç</strong> butonu doğrudan Drive oynatıcısını açar.</div>
+<p>Bu bölümde okul etkinliklerine ait videolar doğrudan site içinden oynatılır. Google Drive ve YouTube kullanılmadığı için telefonda hesap istemez, reklam açmaz.</p>
+<div class="local-video-note">Videolar MP4 olarak pakete eklendi. Android ve iOS cihazlarda <strong>oynat</strong> düğmesine basınca doğrudan açılır.</div>
 <div class="video-jumpbar">
-<button class="video-jump" onclick="document.getElementById('video-1').scrollIntoView({behavior:'smooth',block:'start'})">DANS</button><button class="video-jump" onclick="document.getElementById('video-2').scrollIntoView({behavior:'smooth',block:'start'})">DANS 2</button><button class="video-jump" onclick="document.getElementById('video-3').scrollIntoView({behavior:'smooth',block:'start'})">KONSER</button><button class="video-jump" onclick="document.getElementById('video-4').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 2</button><button class="video-jump" onclick="document.getElementById('video-5').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 3</button><button class="video-jump" onclick="document.getElementById('video-6').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 4</button><button class="video-jump" onclick="document.getElementById('video-7').scrollIntoView({behavior:'smooth',block:'start'})">LOKMA ETKİNLİĞİ</button><button class="video-jump" onclick="document.getElementById('video-8').scrollIntoView({behavior:'smooth',block:'start'})">OKUL MARŞI</button><button class="video-jump" onclick="document.getElementById('video-9').scrollIntoView({behavior:'smooth',block:'start'})">OKUL SATRANÇ TURNUVASI</button><button class="video-jump" onclick="document.getElementById('video-10').scrollIntoView({behavior:'smooth',block:'start'})">TEK ŞAMPİYON</button><button class="video-jump" onclick="document.getElementById('video-11').scrollIntoView({behavior:'smooth',block:'start'})">TİYATRO GRUBU</button>
+<button class="video-jump" onclick="document.getElementById('video-1').scrollIntoView({behavior:'smooth',block:'start'})">KONSER</button>
+<button class="video-jump" onclick="document.getElementById('video-2').scrollIntoView({behavior:'smooth',block:'start'})">OKUL MARŞI</button>
+<button class="video-jump" onclick="document.getElementById('video-3').scrollIntoView({behavior:'smooth',block:'start'})">TEK ŞAMPİYON</button>
+<button class="video-jump" onclick="document.getElementById('video-4').scrollIntoView({behavior:'smooth',block:'start'})">SATRANÇ TURNUVASI</button>
 </div>
 <div class="video-grid">
 <div class="video-card" id="video-1">
-<h3>DANS</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<h3>KONSER</h3>
+<div class="video-frame"><video controls playsinline preload="metadata"><source src="videos/konser.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video></div>
+<p class="muted">Video site içinden oynatılır. Google hesabı gerekmez.</p>
 </div>
 <div class="video-card" id="video-2">
-<h3>DANS 2</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<h3>OKUL MARŞI</h3>
+<div class="video-frame"><video controls playsinline preload="metadata"><source src="videos/okul-marsi.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video></div>
+<p class="muted">Video site içinden oynatılır. Google hesabı gerekmez.</p>
 </div>
 <div class="video-card" id="video-3">
-<h3>KONSER</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<h3>TEK ŞAMPİYON</h3>
+<div class="video-frame"><video controls playsinline preload="metadata"><source src="videos/sampiyon.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video></div>
+<p class="muted">Video site içinden oynatılır. Google hesabı gerekmez.</p>
 </div>
 <div class="video-card" id="video-4">
-<h3>KONSER 2</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-5">
-<h3>KONSER 3</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-6">
-<h3>KONSER 4</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-7">
-<h3>LOKMA ETKİNLİĞİ</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-8">
-<h3>OKUL MARŞI</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-9">
 <h3>OKUL SATRANÇ TURNUVASI</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-10">
-<h3>TEK ŞAMPİYON</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
-</div>
-<div class="video-card" id="video-11">
-<h3>TİYATRO GRUBU</h3>
-<div class="video-frame"><iframe src="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
-<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<div class="video-frame"><video controls playsinline preload="metadata"><source src="videos/satranc.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video></div>
+<p class="muted">Video site içinden oynatılır. Google hesabı gerekmez.</p>
 </div>
 </div>
 </article>
@@ -795,7 +842,7 @@ const sidebar=document.querySelector('.sidebar');
 const overlay=document.querySelector('.overlay');
 const mobileSelect=document.querySelector('#mobileSelect');
 function showSection(id){
-  document.body.classList.add('content-open');
+  document.body.classList.toggle('content-open', id !== 'ana-sayfa');
   closeVideoModal();
   sections.forEach(s=>s.classList.toggle('active',s.id===id));
   links.forEach(l=>l.classList.toggle('active',l.dataset.target===id));
@@ -807,7 +854,7 @@ links.forEach(l=>l.addEventListener('click',()=>showSection(l.dataset.target)));
 document.querySelector('.menu-btn').addEventListener('click',()=>{sidebar.classList.add('open'); overlay.classList.add('show')});
 overlay.addEventListener('click',()=>{sidebar.classList.remove('open'); overlay.classList.remove('show')});
 if(mobileSelect) mobileSelect.addEventListener('change',e=>showSection(e.target.value));
-showSection('video-galeri');
+showSection('ana-sayfa');
 
 function openVideoModal(src,title){
   const modal=document.getElementById('videoModal');

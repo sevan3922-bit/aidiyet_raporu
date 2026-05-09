@@ -11,3 +11,6 @@ Bu sürümde:
 Netlify:
 Build command: boş
 Publish directory: /
+
+
+Güncelleme: Video Galeri yerel MP4 videolarla çalışır. Drive/YouTube kullanılmaz. Açılışta Rapor Konusu varsayılan gelir.
