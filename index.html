@@ -77,6 +77,17 @@ body.content-open .hero{display:none!important;}
   .video-note{font-size:13px;padding:10px}
 }
 
+
+@media (max-width: 768px){
+  .video-grid{grid-template-columns:1fr;gap:14px}
+  .video-frame{display:none !important}
+  .video-card{padding:16px}
+  .video-card h3{font-size:17px}
+  .video-actions{display:grid;grid-template-columns:1fr;gap:10px}
+  .video-play-btn,.video-drive-btn{width:100%;font-size:15px;padding:13px 12px}
+  .video-card .muted{font-size:13px;color:#64748b}
+}
+
 </style>
 </head>
 <body>
@@ -116,8 +127,8 @@ body.content-open .hero{display:none!important;}
 <span class="page-badge">Google Drive Video Alanı</span>
 <h2>Video Galeri</h2>
 </div>
-<p>Bu bölümde Google Drive'a yüklenen okul videoları site içinde oynatılır. YouTube kullanılmadığı için reklam riski yoktur. Videoların açılması için Drive paylaşımı <strong>Bağlantıya sahip olan herkes → Görüntüleyici</strong> olmalıdır.</p>
-<div class="video-note">Telefonda Google Drive gömülü oynatıcı bazen hata verebilir. Bu yüzden her videoya <strong>Mobil Oynat</strong> butonu eklendi. Önce karta dokun, olmazsa Mobil Oynat ile büyük oynatıcıyı aç.</div>
+<p>Bu bölümde Google Drive'a yüklenen okul videoları yer alır. Bilgisayarda video kartlarının içinde oynar. Telefonda Google Drive gömülü oynatıcı hata verebildiği için videolar <strong>Telefonda Aç</strong> düğmesiyle yeni sekmede açılır.</p>
+<div class="video-note">Önemli: Google Drive videoları mobil tarayıcı içinde gömülü oynatıldığında bazen “Beklenmeyen hata” verebilir. Bu nedenle mobilde iframe gizlendi; <strong>Telefonda Aç</strong> butonu doğrudan Drive oynatıcısını açar.</div>
 <div class="video-jumpbar">
 <button class="video-jump" onclick="document.getElementById('video-1').scrollIntoView({behavior:'smooth',block:'start'})">DANS</button><button class="video-jump" onclick="document.getElementById('video-2').scrollIntoView({behavior:'smooth',block:'start'})">DANS 2</button><button class="video-jump" onclick="document.getElementById('video-3').scrollIntoView({behavior:'smooth',block:'start'})">KONSER</button><button class="video-jump" onclick="document.getElementById('video-4').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 2</button><button class="video-jump" onclick="document.getElementById('video-5').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 3</button><button class="video-jump" onclick="document.getElementById('video-6').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 4</button><button class="video-jump" onclick="document.getElementById('video-7').scrollIntoView({behavior:'smooth',block:'start'})">LOKMA ETKİNLİĞİ</button><button class="video-jump" onclick="document.getElementById('video-8').scrollIntoView({behavior:'smooth',block:'start'})">OKUL MARŞI</button><button class="video-jump" onclick="document.getElementById('video-9').scrollIntoView({behavior:'smooth',block:'start'})">OKUL SATRANÇ TURNUVASI</button><button class="video-jump" onclick="document.getElementById('video-10').scrollIntoView({behavior:'smooth',block:'start'})">TEK ŞAMPİYON</button><button class="video-jump" onclick="document.getElementById('video-11').scrollIntoView({behavior:'smooth',block:'start'})">TİYATRO GRUBU</button>
 </div>
@@ -125,68 +136,68 @@ body.content-open .hero{display:none!important;}
 <div class="video-card" id="video-1">
 <h3>DANS</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/preview\', \'DANS\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-2">
 <h3>DANS 2</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/preview\', \'DANS 2\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-3">
 <h3>KONSER</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/preview\', \'KONSER\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-4">
 <h3>KONSER 2</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/preview\', \'KONSER 2\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-5">
 <h3>KONSER 3</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/preview\', \'KONSER 3\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-6">
 <h3>KONSER 4</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/preview\', \'KONSER 4\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-7">
 <h3>LOKMA ETKİNLİĞİ</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/preview\', \'LOKMA ETKİNLİĞİ\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-8">
 <h3>OKUL MARŞI</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/preview\', \'OKUL MARŞI\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-9">
 <h3>OKUL SATRANÇ TURNUVASI</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/preview\', \'OKUL SATRANÇ TURNUVASI\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-10">
 <h3>TEK ŞAMPİYON</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/preview\', \'TEK ŞAMPİYON\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 <div class="video-card" id="video-11">
 <h3>TİYATRO GRUBU</h3>
 <div class="video-frame"><iframe src="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
-<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
-<div class="video-actions"><button class="video-play-btn" onclick="openVideoModal(\'https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/preview\', \'TİYATRO GRUBU\')">▶ Mobil Oynat</button><a class="video-drive-btn" href="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
+<p class="muted">Bilgisayarda kart içinde, telefonda düğmeyle açılır.</p>
+<div class="video-actions"><a class="video-play-btn" href="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/view" target="_blank" rel="noopener">▶ Telefonda Aç</a><a class="video-drive-btn" href="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/view" target="_blank" rel="noopener">Drive’da Aç</a></div>
 </div>
 </div>
 </article>
