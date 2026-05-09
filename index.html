@@ -188,6 +188,40 @@ body.content-open .hero{display:none!important;}
   .inline-photo-card{max-width:100%;}
   .inline-photo-card img{max-height:520px;}
 }
+
+/* Sayfa altı önceki / sonraki geçiş butonları */
+.page-bottom-nav{
+  display:flex;
+  align-items:stretch;
+  justify-content:space-between;
+  gap:14px;
+  margin-top:30px;
+  padding-top:20px;
+  border-top:1px solid var(--line);
+}
+.page-bottom-btn{
+  flex:1;
+  border:1px solid #bfdbfe;
+  background:linear-gradient(135deg,#eff6ff,#ffffff);
+  color:#1e3a8a;
+  border-radius:16px;
+  padding:14px 16px;
+  cursor:pointer;
+  font-weight:900;
+  text-align:left;
+  box-shadow:0 8px 22px rgba(30,58,138,.08);
+  transition:.18s;
+  min-height:68px;
+}
+.page-bottom-btn.next{text-align:right;background:linear-gradient(135deg,#ffffff,#eff6ff)}
+.page-bottom-btn:hover{transform:translateY(-2px);background:#2563eb;color:white;border-color:#2563eb;box-shadow:0 12px 28px rgba(37,99,235,.22)}
+.page-bottom-btn small{display:block;font-size:12px;font-weight:700;opacity:.75;margin-bottom:5px}
+.page-bottom-placeholder{flex:1;min-height:68px}
+@media(max-width:700px){
+  .page-bottom-nav{flex-direction:column;gap:10px}
+  .page-bottom-btn,.page-bottom-btn.next{text-align:left;width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -830,6 +864,57 @@ document.querySelector('.menu-btn').addEventListener('click',()=>{sidebar.classL
 overlay.addEventListener('click',()=>{sidebar.classList.remove('open'); overlay.classList.remove('show')});
 if(mobileSelect) mobileSelect.addEventListener('change',e=>showSection(e.target.value));
 showSection('ana-sayfa');
+
+// Sayfa bitiminde önceki / sonraki geçiş butonlarını otomatik oluşturur
+function setupBottomPageNavigation(){
+  const navItems = links.map(link => {
+    const span = link.querySelector('span');
+    return {
+      id: link.dataset.target,
+      title: span ? span.textContent.trim() : link.dataset.target
+    };
+  }).filter(item => item.id && document.getElementById(item.id));
+
+  navItems.forEach((item, index) => {
+    const section = document.getElementById(item.id);
+    if(!section || section.querySelector('.page-bottom-nav')) return;
+
+    const prev = navItems[index - 1];
+    const next = navItems[index + 1];
+    const nav = document.createElement('div');
+    nav.className = 'page-bottom-nav';
+
+    if(prev){
+      const prevBtn = document.createElement('button');
+      prevBtn.type = 'button';
+      prevBtn.className = 'page-bottom-btn prev';
+      prevBtn.innerHTML = '<small>← Önceki Bölüm</small>' + prev.title;
+      prevBtn.addEventListener('click', () => showSection(prev.id));
+      nav.appendChild(prevBtn);
+    } else {
+      const placeholder = document.createElement('div');
+      placeholder.className = 'page-bottom-placeholder';
+      nav.appendChild(placeholder);
+    }
+
+    if(next){
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'page-bottom-btn next';
+      nextBtn.innerHTML = '<small>Sonraki Bölüm →</small>' + next.title;
+      nextBtn.addEventListener('click', () => showSection(next.id));
+      nav.appendChild(nextBtn);
+    } else {
+      const placeholder = document.createElement('div');
+      placeholder.className = 'page-bottom-placeholder';
+      nav.appendChild(placeholder);
+    }
+
+    section.appendChild(nav);
+  });
+}
+setupBottomPageNavigation();
+
 
 function openVideoModal(src,title){
   const modal=document.getElementById('videoModal');
