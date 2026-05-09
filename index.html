@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#0f172a" name="theme-color"/>
+<title>Aidiyet Duygusunu Geliştirmeye Yönelik Çalışma Raporu</title>
+<style>
+:root{
+  --nav:#0f172a; --nav2:#1e293b; --blue:#2563eb; --sky:#dbeafe;
+  --bg:#f5f7fb; --card:#ffffff; --text:#172033; --muted:#64748b; --line:#e2e8f0;
+  --radius:20px; --shadow:0 12px 35px rgba(15,23,42,.10);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit}.app{display:flex;min-height:100vh}.sidebar{width:310px;background:linear-gradient(180deg,var(--nav),var(--nav2));color:white;position:fixed;inset:0 auto 0 0;overflow:auto;padding:22px 16px;z-index:50}.brand{padding:10px 8px 18px;border-bottom:1px solid rgba(255,255,255,.15);margin-bottom:14px}.brand h1{font-size:20px;line-height:1.25;margin:0 0 8px}.brand p{font-size:13px;color:#cbd5e1;margin:0}.nav-link{width:100%;border:0;background:transparent;color:#e5e7eb;text-align:left;padding:12px 13px;border-radius:14px;cursor:pointer;margin:4px 0;display:block;transition:.18s}.nav-link span{display:block;font-weight:700}.nav-link small{display:block;color:#94a3b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nav-link:hover,.nav-link.active{background:#2563eb;color:white}.nav-link.active small{color:#dbeafe}.download-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);padding:14px;border-radius:16px;margin-top:18px}.download-box a{display:block;text-decoration:none;background:white;color:#172033;font-weight:700;text-align:center;padding:10px;border-radius:12px}.main{margin-left:310px;width:calc(100% - 310px)}.topbar{background:white;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line);box-shadow:0 4px 18px rgba(15,23,42,.06);padding:14px 24px;display:flex;align-items:center;gap:14px}.menu-btn{display:none;border:0;background:#0f172a;color:white;border-radius:12px;padding:10px 12px;font-weight:700}.topbar-title{font-weight:800;color:#0f172a}.hero{background:linear-gradient(135deg,#1e3a8a,#0f172a);color:white;padding:40px 30px}.hero h2{font-size:32px;margin:0 0 12px}.hero p{max-width:950px;color:#e2e8f0;margin:0}.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(130px,1fr));gap:14px;margin-top:24px;max-width:1000px}.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px}.stat strong{display:block;font-size:28px}.wrap{padding:24px}.content-section{display:none;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;margin-bottom:24px}.content-section.active{display:block;animation:fade .18s ease}@keyframes fade{from{opacity:.25;transform:translateY(4px)}to{opacity:1;transform:none}}.section-head{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:20px}.page-badge{display:inline-block;background:var(--sky);color:#1e40af;border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px}.section-head h2{font-size:28px;color:#1e3a8a;margin:12px 0 0}.content-grid{display:block}.page-preview{display:none!important}.text-panel h3{color:#0f172a;font-size:21px;margin:20px 0 8px;border-left:5px solid var(--blue);padding-left:10px}.text-panel p{margin:0 0 13px}.text-panel ul{margin:0 0 15px 21px}.text-panel li{margin-bottom:7px}.page-preview{position:sticky;top:86px;background:#f8fafc;border:1px solid var(--line);border-radius:18px;padding:12px}.page-preview img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}.sub-title{font-weight:900;color:#0f172a;margin:8px 0 12px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:16px}.photo-card{margin:0;background:#f8fafc;border:1px solid var(--line);border-radius:16px;padding:10px}.photo-card img{width:100%;height:210px;object-fit:contain;background:white;border-radius:12px;display:block}.photo-card figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}.muted{color:var(--muted);font-style:italic}.overlay{display:none}.footer{text-align:center;color:#64748b;padding:25px}.jump-mobile{display:none}
+@media(max-width:900px){.app{display:block}.sidebar{transform:translateX(-105%);transition:.25s;width:86vw;max-width:330px}.sidebar.open{transform:translateX(0)}.overlay.show{display:block;position:fixed;inset:0;background:rgba(15,23,42,.48);z-index:45}.main{margin-left:0;width:100%}.menu-btn{display:inline-block}.topbar{padding:12px 14px}.hero{padding:30px 18px}.hero h2{font-size:24px}.hero-stats{grid-template-columns:repeat(2,1fr)}.wrap{padding:14px}.content-section{padding:18px;border-radius:16px}.content-grid{grid-template-columns:1fr}.page-preview{position:relative;top:auto;order:2}.section-head h2{font-size:23px}.gallery{grid-template-columns:1fr}.photo-card img{height:auto;max-height:520px}.jump-mobile{display:block;width:100%;padding:11px;border-radius:12px;border:1px solid var(--line);margin:8px 0 0;background:white}}
+@media(max-width:480px){.hero-stats{grid-template-columns:1fr}.brand h1{font-size:18px}.topbar-title{font-size:14px}.text-panel p,.text-panel li{font-size:15px}.section-head h2{font-size:21px}}
+@media print{.sidebar,.topbar,.overlay{display:none}.main{margin:0;width:100%}.content-section{display:block;box-shadow:none;page-break-after:always}.content-grid{grid-template-columns:1fr}.page-preview{position:relative;top:0}.gallery{grid-template-columns:repeat(2,1fr)}}
+
+/* Başlık esaslı menü, grafikler ve büyütülebilir görseller */
+.nav-link span{white-space:normal;line-height:1.25}
+.dashboard-grid{display:grid;grid-template-columns:repeat(4,minmax(130px,1fr));gap:16px;margin:8px 0 24px}.metric-card{background:linear-gradient(135deg,#eff6ff,#ffffff);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 20px rgba(15,23,42,.06)}.metric-card strong{display:block;font-size:34px;color:#1d4ed8;line-height:1}.metric-card span{display:block;color:#475569;margin-top:8px;font-weight:700}.chart-title{font-size:22px;color:#0f172a;margin:24px 0 10px;border-left:5px solid var(--blue);padding-left:10px}.chart-card{background:#f8fafc;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:18px}.bar-row{display:grid;grid-template-columns:minmax(160px,280px) 1fr minmax(70px,100px);gap:12px;align-items:center;margin:13px 0}.bar-label{font-weight:700;color:#172033}.bar-label b{color:#1d4ed8}.bar-track{height:22px;background:#e2e8f0;border-radius:999px;overflow:hidden;box-shadow:inset 0 1px 3px rgba(15,23,42,.10)}.bar-fill{height:100%;background:linear-gradient(90deg,#1d4ed8,#38bdf8);border-radius:999px;min-width:4px}.bar-value{font-weight:800;color:#1e3a8a;text-align:right}.chart-note{color:#64748b;margin-top:0}.zoomable{cursor:zoom-in;transition:.18s}.zoomable:hover{transform:scale(1.015);filter:brightness(.96)}.image-modal{display:none;position:fixed;z-index:999;inset:0;background:rgba(2,6,23,.86);padding:22px;align-items:center;justify-content:center}.image-modal.open{display:flex}.image-modal img{max-width:96vw;max-height:88vh;border-radius:16px;background:white;box-shadow:0 20px 60px rgba(0,0,0,.45)}.image-modal .close-modal{position:fixed;right:18px;top:14px;border:0;background:white;color:#0f172a;font-size:26px;font-weight:900;border-radius:999px;width:44px;height:44px;cursor:pointer}.zoom-hint{display:inline-block;margin-top:8px;font-size:13px;color:#64748b;font-weight:700}
+@media(max-width:900px){.dashboard-grid{grid-template-columns:repeat(2,1fr)}.bar-row{grid-template-columns:1fr;gap:6px}.bar-value{text-align:left}.chart-card{padding:14px}}
+@media(max-width:480px){.dashboard-grid{grid-template-columns:1fr}.metric-card strong{font-size:30px}.image-modal{padding:10px}.image-modal img{max-width:98vw;max-height:82vh}.image-modal .close-modal{right:10px;top:10px}}
+
+/* Drive video galeri */
+.video-top-buttons{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}.video-top-btn{border:0;background:#dc2626;color:white;font-weight:900;border-radius:999px;padding:10px 14px;cursor:pointer;box-shadow:0 6px 16px rgba(220,38,38,.20)}.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:18px}.video-card{background:#f8fafc;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 8px 22px rgba(15,23,42,.06)}.video-card h3{margin:4px 0 10px;color:#0f172a;font-size:18px;border-left:5px solid #dc2626;padding-left:10px}.video-frame{width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#020617;border:1px solid var(--line)}.video-frame iframe{width:100%;height:100%;border:0}.video-note{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:16px;padding:14px;margin:14px 0;font-weight:700}.drive-id{font-family:Consolas,monospace;background:#eef2ff;color:#1e3a8a;padding:2px 6px;border-radius:6px}.video-menu-title{font-size:13px;color:#cbd5e1;margin:14px 8px 6px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.video-jumpbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.video-jump{border:1px solid #fecaca;background:#fff1f2;color:#991b1b;border-radius:999px;padding:9px 12px;font-weight:900;cursor:pointer}.video-jump:hover{background:#dc2626;color:#fff}.video-card{scroll-margin-top:22px}
+@media(max-width:900px){.video-top-buttons{margin-left:0;width:100%}.video-top-btn{width:100%}.topbar{flex-wrap:wrap}.video-grid{grid-template-columns:1fr}}
+
+/* Düzeltilmiş tablo düzeni */
+.report-table-wrap{width:100%;overflow-x:auto;margin:20px 0;border-radius:16px;border:1px solid var(--line);box-shadow:0 8px 22px rgba(15,23,42,.06);background:white}
+.report-table{width:100%;border-collapse:collapse;min-width:720px;font-size:15px;line-height:1.45}
+.report-table th{background:#1e3a8a;color:white;text-align:left;padding:13px 14px;font-weight:900;position:sticky;top:0;z-index:1}
+.report-table td{border-top:1px solid var(--line);padding:13px 14px;vertical-align:top;color:#172033;background:white}
+.report-table tr:nth-child(even) td{background:#f8fafc}
+.report-table td:first-child{font-weight:800;color:#1e3a8a;min-width:160px}
+.prepared-hero{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:14px 18px;font-weight:900;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.13)}
+.prepared-hero span{display:block;font-size:13px;color:#dbeafe;font-weight:700;letter-spacing:.02em}.prepared-hero b{display:block;font-size:20px;line-height:1.25}.clean-note{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;border-radius:14px;padding:12px 14px;margin:12px 0;font-weight:700}
+@media(max-width:900px){.report-table{min-width:680px;font-size:14px}.prepared-hero{width:100%;display:block}.prepared-hero b{font-size:18px}}
+
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+<div class="app">
+<aside class="sidebar">
+<div class="brand">
+<h1>Bozyaka Şehit Fethi Bey Anadolu Lisesi</h1>
+<p>Aidiyet Duygusunu Geliştirmeye Yönelik Çalışma Raporu</p>
+</div>
+<nav><div class="video-menu-title">Video Alanı</div><button class="nav-link" data-target="video-galeri"><span>🎬 Video Galeri</span><small>Google Drive videoları site içinde açılır</small></button><button class="nav-link" data-target="istatistik"><span>İstatistik ve Grafikler</span><small>Öğrenci dağılımı ve aidiyet göstergeleri</small></button><button class="nav-link" data-target="sayfa-01"><span>Rapor Konusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-02"><span>1. Raporun Amacı</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-03"><span>2. Çalışmanın Gerekçesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-04"><span>2.1. Rehberlik Açısından Gerekçenin Önemi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-05"><span>Başarıların görünür kılınması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-06"><span>3.1. Yöntemin Sınırları ve Güçlü Yanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-07"><span>5. Elde Edilen Genel Bulgular</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-08"><span>5.1. Öne Çıkan Değerlendirmeler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-09"><span>6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-10"><span>6.3. Sportif Etkinlikler ve Okulu Temsil</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-11"><span>6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-12"><span>Sanatsal üretim ve bireysel yetenek görünürlüğü</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-13"><span>6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-14"><span>Online satranç turnuvası duyurusu</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-15"><span>8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-16"><span>10. Rehberlik Açısından Güçlü Yönler</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-17"><span>11. Geliştirilmesi Gereken Alanlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-18"><span>11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-19"><span>12. Önerilen Yeni Çalışmalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-20"><span>12.1. Yeni Çalışmaların Uygulama İlkeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-21"><span>13. Sonuç ve Genel Değerlendirme</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-22"><span>13.1. Genel Değerlendirme Maddeleri</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-23"><span>15. Kaynak / Dayanak</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-24"><span>15.1. Dayanak Olarak Kullanılan Kanıtlar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-25"><span>16.1. Veri Özeti ve Kapsam</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-26"><span>16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-27"><span>16.5. Rehberlik Açısından Pozitif Etki Alanları</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-28"><span>16.7. Gelişim Alanları ve Riskli Noktalar</span><small>Rapor bölümü</small></button><button class="nav-link" data-target="sayfa-29"><span>16.9. Karar Maddeleri</span><small>Rapor bölümü</small></button></nav>
+<div class="download-box">
+<p style="margin:0 0 10px;color:#cbd5e1;font-size:13px">Orijinal rapor dosyası da pakete eklendi.</p>
+<a href="docs/aidiyet_raporu.pdf" rel="noopener" target="_blank">PDF'yi Aç</a>
+</div>
+</aside>
+<main class="main">
+<div class="topbar">
+<button class="menu-btn">☰ Menü</button>
+<div class="topbar-title">Bölüm Menüsü</div><div class="video-top-buttons"><button class="video-top-btn" onclick="showSection('video-galeri')">🎬 Video Galeri</button></div>
+<select class="jump-mobile" id="mobileSelect"><option value="video-galeri">🎬 Video Galeri</option><option value="istatistik">İstatistik ve Grafikler</option><option value="sayfa-01">Rapor Konusu</option><option value="sayfa-02">1. Raporun Amacı</option><option value="sayfa-03">2. Çalışmanın Gerekçesi</option><option value="sayfa-04">2.1. Rehberlik Açısından Gerekçenin Önemi</option><option value="sayfa-05">Başarıların görünür kılınması</option><option value="sayfa-06">3.1. Yöntemin Sınırları ve Güçlü Yanları</option><option value="sayfa-07">5. Elde Edilen Genel Bulgular</option><option value="sayfa-08">5.1. Öne Çıkan Değerlendirmeler</option><option value="sayfa-09">6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</option><option value="sayfa-10">6.3. Sportif Etkinlikler ve Okulu Temsil</option><option value="sayfa-11">6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</option><option value="sayfa-12">Sanatsal üretim ve bireysel yetenek görünürlüğü</option><option value="sayfa-13">6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</option><option value="sayfa-14">Online satranç turnuvası duyurusu</option><option value="sayfa-15">8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</option><option value="sayfa-16">10. Rehberlik Açısından Güçlü Yönler</option><option value="sayfa-17">11. Geliştirilmesi Gereken Alanlar</option><option value="sayfa-18">11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</option><option value="sayfa-19">12. Önerilen Yeni Çalışmalar</option><option value="sayfa-20">12.1. Yeni Çalışmaların Uygulama İlkeleri</option><option value="sayfa-21">13. Sonuç ve Genel Değerlendirme</option><option value="sayfa-22">13.1. Genel Değerlendirme Maddeleri</option><option value="sayfa-23">15. Kaynak / Dayanak</option><option value="sayfa-24">15.1. Dayanak Olarak Kullanılan Kanıtlar</option><option value="sayfa-25">16.1. Veri Özeti ve Kapsam</option><option value="sayfa-26">16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</option><option value="sayfa-27">16.5. Rehberlik Açısından Pozitif Etki Alanları</option><option value="sayfa-28">16.7. Gelişim Alanları ve Riskli Noktalar</option><option value="sayfa-29">16.9. Karar Maddeleri</option></select>
+</div>
+<section class="hero">
+<h2>2025-2026 Eğitim Öğretim Yılı Aidiyet Raporu</h2>
+<div class="prepared-hero"><span>Hazırlayan</span><b>Cenk Kurt - Celal Paçal / Rehberlik Servisi</b></div>
+<div class="hero-stats">
+<div class="stat"><strong>29</strong> Sayfa</div>
+<div class="stat"><strong>55</strong> Fotoğraf</div>
+<div class="stat"><strong>772</strong> Öğrenci</div>
+<div class="stat"><strong>Mobil</strong> Android / iOS</div>
+</div>
+</section>
+<div class="wrap">
+
+<article class="content-section" id="video-galeri">
+<div class="section-head">
+<span class="page-badge">Google Drive Video Alanı</span>
+<h2>Video Galeri</h2>
+</div>
+<p>Bu bölümde Google Drive'a yüklenen okul videoları site içinde oynatılır. YouTube kullanılmadığı için reklam riski yoktur. Videoların açılması için Drive paylaşımı <strong>Bağlantıya sahip olan herkes → Görüntüleyici</strong> olmalıdır.</p>
+<div class="video-note">Üstteki kırmızı <strong>Video Galeri</strong> butonuna ya da sol menüdeki <strong>Video Galeri</strong> başlığına tıklanınca bu alan açılır. Aşağıdaki küçük başlık butonları ilgili videoya kaydırır.</div>
+<div class="video-jumpbar">
+<button class="video-jump" onclick="document.getElementById('video-1').scrollIntoView({behavior:'smooth',block:'start'})">DANS</button><button class="video-jump" onclick="document.getElementById('video-2').scrollIntoView({behavior:'smooth',block:'start'})">DANS 2</button><button class="video-jump" onclick="document.getElementById('video-3').scrollIntoView({behavior:'smooth',block:'start'})">KONSER</button><button class="video-jump" onclick="document.getElementById('video-4').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 2</button><button class="video-jump" onclick="document.getElementById('video-5').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 3</button><button class="video-jump" onclick="document.getElementById('video-6').scrollIntoView({behavior:'smooth',block:'start'})">KONSER 4</button><button class="video-jump" onclick="document.getElementById('video-7').scrollIntoView({behavior:'smooth',block:'start'})">LOKMA ETKİNLİĞİ</button><button class="video-jump" onclick="document.getElementById('video-8').scrollIntoView({behavior:'smooth',block:'start'})">OKUL MARŞI</button><button class="video-jump" onclick="document.getElementById('video-9').scrollIntoView({behavior:'smooth',block:'start'})">OKUL SATRANÇ TURNUVASI</button><button class="video-jump" onclick="document.getElementById('video-10').scrollIntoView({behavior:'smooth',block:'start'})">TEK ŞAMPİYON</button><button class="video-jump" onclick="document.getElementById('video-11').scrollIntoView({behavior:'smooth',block:'start'})">TİYATRO GRUBU</button>
+</div>
+<div class="video-grid">
+<div class="video-card" id="video-1">
+<h3>DANS</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1UuUuOb4lLXfHITFacIyIu-5_ww_JlKir/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-2">
+<h3>DANS 2</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1R60MqyRQTygk0CXk--4DkVBK8-_uC1Hp/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-3">
+<h3>KONSER</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1hyo2UFe-bOiMbIQhfWjhb4NJswTv0p_7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-4">
+<h3>KONSER 2</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1O8DIaQYIy7dSH0oFv_MCtEl2dQ22jYeD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-5">
+<h3>KONSER 3</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/10W_i1fXCF-aooCfSY4Kfgri-_zLL5pvC/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-6">
+<h3>KONSER 4</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1BTiyPATnB4kek5Ez2VQXxfMss4C55Co7/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-7">
+<h3>LOKMA ETKİNLİĞİ</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1htXni9ilbOaz-rdX9b0kLuiu1pAzCftd/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-8">
+<h3>OKUL MARŞI</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1ExoOznBxOsvt-P1bX9VIv97XVQoOX6AY/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-9">
+<h3>OKUL SATRANÇ TURNUVASI</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1m5NqjmJjgV8x5EwXwBH1hTMqiXFCBwgo/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-10">
+<h3>TEK ŞAMPİYON</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/10jPljcu6fDrb6SCNCIk7gFaaBlUPk1SD/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+<div class="video-card" id="video-11">
+<h3>TİYATRO GRUBU</h3>
+<div class="video-frame"><iframe src="https://drive.google.com/file/d/1nwueELyTIIsREjtMa7xFzY4sxVDfzvoU/preview" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+<p class="muted">Video Google Drive üzerinden site içinde oynatılır.</p>
+</div>
+</div>
+</article>
+
+<article class="content-section" id="istatistik">
+<div class="section-head">
+<span class="page-badge">Genel Bakış</span>
+<h2>İstatistik ve Grafikler</h2>
+</div>
+<div class="dashboard-grid">
+<div class="metric-card"><strong>772</strong><span>Toplam öğrenci</span></div>
+<div class="metric-card"><strong>526</strong><span>Kız öğrenci</span></div>
+<div class="metric-card"><strong>246</strong><span>Erkek öğrenci</span></div>
+<div class="metric-card"><strong>9</strong><span>Etkinlik kategorisi</span></div>
+</div>
+<h3 class="chart-title">Öğrenci Dağılımı</h3>
+<div class="chart-card">
+<div class="bar-row"><div class="bar-label">Kız öğrenci <b>526</b></div><div class="bar-track"><div class="bar-fill" style="width:68.1%"></div></div><div class="bar-value">%68,1</div></div>
+<div class="bar-row"><div class="bar-label">Erkek öğrenci <b>246</b></div><div class="bar-track"><div class="bar-fill" style="width:31.9%"></div></div><div class="bar-value">%31,9</div></div>
+</div>
+<h3 class="chart-title">Etkinliklere Yaklaşık Ulaşım</h3>
+<div class="chart-card">
+<div class="bar-row"><div class="bar-label">Rehberlik çalışmaları <b>772</b></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><div class="bar-value">Çok yüksek</div></div>
+<div class="bar-row"><div class="bar-label">Tören ve kutlamalar <b>700</b></div><div class="bar-track"><div class="bar-fill" style="width:90.7%"></div></div><div class="bar-value">Çok yüksek</div></div>
+<div class="bar-row"><div class="bar-label">Sanatsal / akademik çalışmalar <b>220</b></div><div class="bar-track"><div class="bar-fill" style="width:28.5%"></div></div><div class="bar-value">Orta</div></div>
+<div class="bar-row"><div class="bar-label">Kültürel geziler <b>180</b></div><div class="bar-track"><div class="bar-fill" style="width:23.3%"></div></div><div class="bar-value">Yüksek</div></div>
+<div class="bar-row"><div class="bar-label">Online satranç turnuvası <b>60</b></div><div class="bar-track"><div class="bar-fill" style="width:7.8%"></div></div><div class="bar-value">Özel etki</div></div>
+</div>
+<h3 class="chart-title">Aidiyet Etki Göstergesi</h3>
+<div class="chart-card">
+<p class="chart-note">Bu grafik, rapordaki nitel değerlendirmelerin web görünümü için 100'lük göstergeye dönüştürülmüş özetidir.</p>
+<div class="bar-row"><div class="bar-label">Okul kimliği ve ortak değerler</div><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div><div class="bar-value">95</div></div>
+<div class="bar-row"><div class="bar-label">Rehberlik ve önleyici destek</div><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div><div class="bar-value">95</div></div>
+<div class="bar-row"><div class="bar-label">Akran ilişkileri ve sosyal bağ</div><div class="bar-track"><div class="bar-fill" style="width:88%"></div></div><div class="bar-value">88</div></div>
+<div class="bar-row"><div class="bar-label">Başarıların görünür kılınması</div><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><div class="bar-value">86</div></div>
+<div class="bar-row"><div class="bar-label">Kulüp ve yarışma çeşitliliği</div><div class="bar-track"><div class="bar-fill" style="width:78%"></div></div><div class="bar-value">78</div></div>
+</div>
+</article>
+<article class="content-section" id="sayfa-01">
+<div class="section-head">
+<span class="page-badge">Sayfa 1 / 29</span>
+<h2>Rapor Konusu</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>2025-2026 EĞİTİM ÖĞRETİM YILI</h3>
+<h3>BOZYAKA ŞEHİT FETHİ BEY ANADOLU LİSESİ</h3>
+<h3>AİDİYET DUYGUSUNU GELİŞTİRMEYE YÖNELİK ÇALIŞMA RAPORU</h3>
+<p>Rapor Konusu Öğrencilerde okul aidiyetini, sınıf bağlılığını, akran ilişkilerini ve okul kültürüne katılımı güçlendirme çalışmaları. Kapsam Sosyal, kültürel, sportif, akademik, sanatsal, rehberlik, kulüp çalışmaları, tören-kutlama süreçleri ve okul içi ortak yaşam alanları.</p>
+<p>Hazırlayan: Cenk Kurt- Celal Paçal/Rehberlik Servisi</p></div>
+
+</div>
+<p class="muted">Bu bölümde ayrı çıkarılmış fotoğraf bulunmuyor.</p>
+</article>
+<article class="content-section" id="sayfa-02">
+<div class="section-head">
+<span class="page-badge">Sayfa 2 / 29</span>
+<h2>1. Raporun Amacı</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>1. Raporun Amacı</h3>
+<p>Bu raporun temel amacı, Bozyaka Şehit Fethi Bey Anadolu Lisesinde öğrencilerin okula, sınıfa, öğretmenlerine, akran grubuna ve okul kültürüne yönelik aidiyet duygularını geliştirmek amacıyla yürütülen çalışmaları bütüncül biçimde değerlendirmektir. Aidiyet duygusu; öğrencinin okulda yalnızca bulunması değil, okul ortamında kendini kabul edilmiş, değer verilmiş, güvende ve anlamlı bir grubun parçası olarak hissetmesidir.</p>
+<p>Okul ortamında öğrenci birlikteliği</p>
+<p>Ortak tören ve kutlama atmosferi</p>
+<p>Rapor kapsamında okul içi ve okul dışı etkinlik fotoğrafları, tören ve kutlama görüntüleri, gezi faaliyetleri, sportif başarılar, yarışma ve kulüp duyuruları, rehberlik çalışmaları ve okul panoları incelenmiştir. Bu inceleme; öğrencilerin okul yaşamına hangi yollarla katıldığını, hangi etkinlik türlerinin okul kimliğini güçlendirdiğini ve öğrencilerin sosyal bağ kurma süreçlerinin nasıl desteklendiğini ortaya koymayı hedeflemektedir. Çalışmanın bir diğer amacı, okulda yürütülen sosyal, kültürel, sportif, sanatsal ve akademik faaliyetlerin yalnızca etkinlik olarak değil; aynı zamanda önleyici rehberlik ve okul iklimini geliştirme aracı olarak değerlendirilmesini sağlamaktır. Bu bakış açısıyla her etkinlik, öğrencinin okula bağlanmasını, arkadaş ilişkilerini geliştirmesini, olumlu davranış kazanmasını ve okuldan kopma riskinin azalmasını destekleyen bir fırsat olarak ele alınmıştır.</p>
+<h3>1.1. Amaçların Ayrıntılı Açıklaması</h3>
+<ul><li>Öğrencilerin okul ortamında kendilerini değerli ve görünür hissetmelerini destekleyen çalışmaları belirlemek.</li><li>Sosyal, kültürel, sportif, akademik ve sanatsal etkinliklerin öğrencilerin okul bağlılığına katkısını değerlendirmek.</li><li>Okul kimliği, ortak değerler, törenler ve grup etkinlikleri yoluyla oluşan birlik duygusunu görünür kılmak.</li></ul></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 2 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_02_foto_01.jpeg"/><figcaption>Sayfa 2 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 2 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_02_foto_02.jpeg"/><figcaption>Sayfa 2 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-03">
+<div class="section-head">
+<span class="page-badge">Sayfa 3 / 29</span>
+<h2>2. Çalışmanın Gerekçesi</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>yaklaşımını güçlendirmek.</p>
+<ul><li>Risk altındaki, devamsızlık eğilimi gösteren veya sosyal olarak içe kapanan öğrenciler için koruyucu rehberlik</li><li>Öğrenci katılımını artıracak yeni çalışmalar için okulun mevcut güçlü yönlerini ve gelişim alanlarını ortaya koymak.</li></ul>
+<h3>2. Çalışmanın Gerekçesi</h3>
+<p>Okula aidiyet duygusu, öğrencinin okul yaşamına duygusal, sosyal ve davranışsal olarak bağlanmasını ifade eder. Kendini okulun doğal ve değerli bir parçası olarak hisseden öğrencilerde devamsızlık eğiliminin azaldığı, olumlu davranışların arttığı, okul kurallarına uyumun güçlendiği ve akademik motivasyonun desteklendiği bilinmektedir. Bu nedenle aidiyet, yalnızca duygusal bir durum değil; okul başarısını, sınıf iklimini ve öğrenci iyilik halini doğrudan etkileyen temel bir eğitim göstergesidir.</p>
+<p>Gezi ve sosyal öğrenme ortamı Aidiyet duygusu zayıf olan öğrencilerde ise yalnızlaşma, okuldan uzaklaşma, akran ilişkilerinde zorluk, derse karşı ilgisizlik, davranış sorunları ve devamsızlık gibi riskler ortaya çıkabilmektedir. Özellikle ergenlik döneminde öğrencilerin kabul görme, fark edilme ve bir gruba ait olma ihtiyacı artmaktadır. Bu ihtiyaç okul içinde sağlıklı biçimde desteklenmediğinde öğrenci kendisini dışlanmış hissedebilir veya okuldan psikolojik olarak uzaklaşabilir. Bu raporun hazırlanma gerekçesi, okul genelinde sürdürülen etkinliklerin öğrenciler üzerindeki olumlu etkilerini daha sistemli biçimde görünür hale getirmek ve rehberlik hizmetleri açısından kullanılabilir somut veri üretmektir. Fotoğraflar, duyurular ve etkinlik kayıtları; öğrencilerin hangi alanlarda daha çok yer aldığını, okulun hangi</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 3 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_03_foto_01.jpeg"/><figcaption>Sayfa 3 / Fotoğraf 1</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-04">
+<div class="section-head">
+<span class="page-badge">Sayfa 4 / 29</span>
+<h2>2.1. Rehberlik Açısından Gerekçenin Önemi</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>uygulamalarla aidiyet oluşturduğunu ve hangi alanlarda güçlenmeye ihtiyaç olduğunu ortaya koyan önemli kanıtlardır.</p>
+<p>Sınıf / okul içi sosyal etkinlik çalışması</p>
+<h3>2.1. Rehberlik Açısından Gerekçenin Önemi</h3>
+<ul><li>Aidiyet duygusu güçlü olan öğrenciler okulda daha güvende ve desteklenmiş hisseder.</li><li>Aidiyeti yüksek öğrenciler, okul içi sosyal yaşama ve öğrenme süreçlerine daha etkin katılır.</li><li>Ortak etkinlikler, akran desteği ve olumlu okul iklimi, öğrenciler için koruyucu faktör görevi görür.</li><li>Düzenli kayıt altına alınan faaliyetler, yıl sonu rehberlik değerlendirmelerinde somut dayanak oluşturur.</li><li>Etkinliklerin yalnızca yapılması değil, etkisinin izlenmesi, okul gelişim planı açısından değer taşır.</li></ul>
+<h3>3. Fotoğraflardan Yararlanma Yöntemi</h3>
+<p>Bu bölümde kullanılan fotoğraflar, öğrencileri tek tek tanımlamak amacıyla değil; okul genelinde yürütülen aidiyet geliştirici çalışmaların somut yansımalarını değerlendirmek amacıyla ele alınmıştır. Görseller; öğrenci katılımı, grup bütünlüğü, okul kimliği, sosyal sorumluluk, başarıların görünür kılınması, sportif ve sanatsal temsil, kültürel geziler, sınıf dışı etkileşim, kulüp çalışmaları ve okul iklimi başlıkları altında incelenmiştir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 4 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_04_foto_01.jpeg"/><figcaption>Sayfa 4 / Fotoğraf 1</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-05">
+<div class="section-head">
+<span class="page-badge">Sayfa 5 / 29</span>
+<h2>Başarıların görünür kılınması</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Başarıların görünür kılınması</p>
+<p>Bilgilendirme / toplantı ortamı</p>
+<p>Fotoğraflar yorumlanırken şu ölçütler dikkate alınmıştır: Etkinliğe katılan öğrenci sayısının görünürlüğü, öğrencilerin birlikte bulunma biçimi, etkinliğin okul kimliğini yansıtma düzeyi, başarı veya katılımın görünür kılınıp kılınmadığı, öğrencinin aktif rol alma olasılığı ve etkinliğin okul içi sosyal bağlara katkısı. Bu yöntem sayesinde her görsel, sadece bir anı değil, eğitimsel ve rehberlik temelli bir veri olarak değerlendirilmiştir.</p>
+<p>Okul panosu ve değerler çalışması Görsel kanıtların değerlendirilmesinde bağlam önemli kabul edilmiştir. Örneğin bir tören fotoğrafı ortak değerleri ve okul kültürünü; gezi fotoğrafı sosyal bağ ve yaşantı temelli öğrenmeyi; bir pano görüntüsü ise okulun değer eğitimini ve görünür kültürünü; başarı fotoğrafı ise öğrencinin takdir edilmesini ve okul adına temsil sorumluluğunu göstermektedir. Böylece aynı fotoğraf birden fazla aidiyet boyutuna katkı sağlayan veri olarak ele alınabilmektedir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 5 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_05_foto_01.jpeg"/><figcaption>Sayfa 5 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 5 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_05_foto_02.jpeg"/><figcaption>Sayfa 5 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 5 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_05_foto_03.jpeg"/><figcaption>Sayfa 5 / Fotoğraf 3</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-06">
+<div class="section-head">
+<span class="page-badge">Sayfa 6 / 29</span>
+<h2>3.1. Yöntemin Sınırları ve Güçlü Yanları</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>3.1. Yöntemin Sınırları ve Güçlü Yanları</h3>
+<p>alınmalıdır.</p>
+<ul><li>Fotoğraflar doğrudan nicel istatistik yerine nitel gözlem verisi sunar.</li><li>Görseller, okul iklimini ve katılım örüntülerini somutlaştırdığı için güçlü kanıt niteliği taşır.</li><li>Tek başına fotoğraf değerlendirmesi yeterli değildir; rehberlik gözlemleri ve sınıf içi izlemelerle birlikte ele</li><li>Etkinlik çeşitliliğini göstermesi bakımından fotoğraflar okulun çok yönlü yapısını görünür kılar.</li><li>Yıl boyunca düzenli arşivleme yapılması, gelecekte karşılaştırmalı değerlendirme imkânı sunar.</li></ul>
+<h3>4. Hedef Kitle</h3>
+<p>Aidiyet geliştirme çalışmaları temelde okul genelindeki tüm öğrencileri kapsamakla birlikte, bu raporda belirli öğrenci gruplarına özel bir dikkat gösterilmektedir. Çünkü aidiyet duygusu tüm öğrenciler için önemli olsa da bazı öğrenciler bu konuda daha fazla desteğe ihtiyaç duyabilir. Bu nedenle hedef kitle hem genel hem de öncelikli destek grupları şeklinde düşünülmüştür.</p>
+<p>Okul önünde ortak grup görüntüsü</p>
+<p>Okul kimliği ve ortak temsil</p>
+<h3>4.1. Genel Hedef Kitle</h3>
+<ul><li>Okul genelindeki tüm öğrenciler.</li><li>Okul içi sosyal, kültürel, sportif, sanatsal ve akademik etkinliklere katılan öğrenciler.</li><li>Kulüp, yarışma, gezi, tören ve rehberlik çalışmalarında yer alan tüm öğrenci grupları.</li></ul>
+<h3>4.2. Öncelikli Destek Gerektiren Öğrenci Grupları</h3>
+<ul><li>Okula yeni başlayan ve uyum sürecinde desteğe ihtiyaç duyan öğrenciler.</li><li>Devamsızlık riski bulunan veya okula bağlılığı zayıflayan öğrenciler.</li><li>Arkadaş ilişkilerinde güçlük yaşayan öğrenciler.</li><li>Kendini yalnız, dışlanmış veya sınıf ortamına uzak hisseden öğrenciler.</li><li>Akademik motivasyonu düşük olan öğrenciler.</li></ul></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 6 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_06_foto_01.jpeg"/><figcaption>Sayfa 6 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 6 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_06_foto_02.jpeg"/><figcaption>Sayfa 6 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-07">
+<div class="section-head">
+<span class="page-badge">Sayfa 7 / 29</span>
+<h2>5. Elde Edilen Genel Bulgular</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Bu hedef kitle yaklaşımı, aidiyetin yalnızca etkinlik yapan öğrenciler üzerinden değil, katılımı sınırlı kalan öğrenciler açısından da ele alınmasını sağlar. Böylece okul; yalnızca mevcut katılımı belgeleyen değil, dışarıda kalma riski taşıyan öğrencileri de sisteme dahil etmeyi amaçlayan kapsayıcı bir yaklaşıma yönelmiş olur.</p>
+<ul><li>Sosyal etkinliklere katılımı sınırlı olan öğrenciler.</li><li>Okul kurallarını benimseme ve sorumluluk alma konusunda rehberliğe ihtiyaç duyan öğrenciler.</li></ul>
+<h3>5. Elde Edilen Genel Bulgular</h3>
+<p>İlk beş bölüm kapsamında incelenen fotoğraflar ve içerikler bir bütün olarak değerlendirildiğinde, okulda öğrencilerin farklı alanlarda görünür olduğu, çok yönlü etkinliklere katıldığı ve ortak okul deneyimi geliştirdiği görülmektedir. Sosyal katılım, başarıların takdiri, okul kimliği, akran ilişkileri, kültürel/sportif temsil ve kulüp-yarışma çeşitliliği aidiyet duygusunu destekleyen temel alanlar olarak öne çıkmaktadır.</p>
+<p>Okul kültürü ve ortak kimlik çalışması</p>
+<p>Tören ve kutlama sürecinde grup katılımı</p>
+<p>Gözlem Alanı Durum Aidiyet Açısından Değerlendirme Sosyal katılım Öğrencilerin grup halinde tören, gezi, yarışma ve okul etkinliklerinde yer aldığı görülmektedir. Öğrencilerin okul yaşamına aktif katılımcı olarak dahil edildiğini ve ortak yaşantılar yoluyla sosyal bağ kurduklarını göstermektedir. Başarıların takdiri Ödül, derece, spor karşılaşması ve yarışma fotoğrafları yer almaktadır. Başarıların görünür kılınması, öğrencinin emeklerinin okul tarafından fark edildiğini hissetmesini sağlar. Okul kimliği Okul binası, bayrak, tören alanı, pano ve okul ortamı fotoğraflarda görülmektedir. Ortak semboller öğrencilerin kurumsal kimliği benimsemesine ve “bu okulun bir parçasıyım” duygusunun güçlenmesine katkı sağlar. Akran ilişkileri Öğrencilerin birlikte gezilerde, etkinliklerde ve grup çalışmalarında bulunduğu görülmektedir. Olumlu akran ilişkileri öğrencinin okulda kabul gördüğünü hissetmesine, yalnızlık riskinin azalmasına ve sınıf ikliminin güçlenmesine katkı verir.</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Gözlem Alanı</th><th>Durum</th><th>Aidiyet Açısından Değerlendirme</th></tr></thead><tbody><tr><td>Sosyal katılım</td><td>Öğrencilerin grup halinde tören, gezi, yarışma ve okul etkinliklerinde yer aldığı görülmektedir.</td><td>Öğrencilerin okul yaşamına aktif katılımcı olarak dahil edildiğini ve ortak yaşantılar yoluyla sosyal bağ kurduklarını göstermektedir.</td></tr><tr><td>Başarıların takdiri</td><td>Ödül, derece, spor karşılaşması ve yarışma fotoğrafları yer almaktadır.</td><td>Başarıların görünür kılınması, öğrencinin emeklerinin okul tarafından fark edildiğini hissetmesini sağlar.</td></tr><tr><td>Okul kimliği</td><td>Okul binası, bayrak, tören alanı, pano ve okul ortamı fotoğraflarda görülmektedir.</td><td>Ortak semboller öğrencilerin kurumsal kimliği benimsemesine ve “bu okulun bir parçasıyım” duygusunun güçlenmesine katkı sağlar.</td></tr><tr><td>Akran ilişkileri</td><td>Öğrencilerin birlikte gezilerde, etkinliklerde ve grup çalışmalarında bulunduğu görülmektedir.</td><td>Olumlu akran ilişkileri öğrencinin okulda kabul gördüğünü hissetmesine, yalnızlık riskinin azalmasına ve sınıf ikliminin güçlenmesine katkı verir.</td></tr></tbody></table></div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 7 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_07_foto_01.jpeg"/><figcaption>Sayfa 7 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 7 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_07_foto_02.jpeg"/><figcaption>Sayfa 7 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-08">
+<div class="section-head">
+<span class="page-badge">Sayfa 8 / 29</span>
+<h2>5.1. Öne Çıkan Değerlendirmeler</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Kültürel / sportif temsil Gezi, spor, yarışma ve performans içerikli fotoğraflar bulunmaktadır. Öğrencilerin farklı ilgi alanlarıyla okulu temsil etmesi, aidiyet duygusunu ve sorumluluk bilincini artırır. Kulüp ve yarışma çeşitliliği Dart, pi günü, kimya, müzik, İngilizce ve satranç gibi farklı yarışma duyuruları görülmektedir. Farklı yetenek alanlarının desteklenmesi öğrencilerin okulda kendilerine uygun bir yer bulmasını kolaylaştırır.</p>
+<p>Grup bütünlüğü ve okul aidiyeti</p>
+<p>Gezi ve sosyal öğrenme ortamı</p>
+<h3>5.1. Öne Çıkan Değerlendirmeler</h3>
+<p>benimsendiğini düşündürmektedir.</p>
+<p>koruyucu bağlar oluşturmaktadır.</p>
+<p>sağlar.</p>
+<ul><li>Toplu etkinlikler, öğrencilerin okul yaşamına yalnızca bireysel değil, grup üyesi olarak katıldığını göstermektedir.</li><li>Tören, kutlama ve ortak alan kullanımı, okul kültürünün yalnızca kural düzeyinde değil, yaşantı düzeyinde de</li><li>Gezi ve sosyal öğrenme ortamları, öğrenci-öğretmen ve öğrenci-öğrenci ilişkilerini güçlendirerek aidiyet için</li><li>Başarıların görünür kılınması, okulun öğrenciyi fark eden ve takdir eden bir kurum olarak algılanmasına katkı</li><li>Pano, toplantı ve rehberlik çalışmaları; okulun değer, iletişim ve yönlendirme boyutunu güçlendirmektedir.</li><li>Çeşitli alanlardaki yarışma ve kulüp duyuruları, okulun çok yönlü öğrenci gelişimini desteklediğini göstermektedir.</li></ul>
+<h3>5.2. Sonuç Niteliğinde Kısa Yorum</h3>
+<p>İlk beş bölümde yer alan veriler, Bozyaka Şehit Fethi Bey Anadolu Lisesinde aidiyet duygusunu destekleyen çok yönlü bir okul iklimi bulunduğunu göstermektedir. Sosyal katılımı, görünür başarıyı, ortak okul kimliğini ve rehberlik yaklaşımını bir araya getiren bu yapı; öğrencilerin okula bağlanmasını destekleyen güçlü bir temel oluşturmaktadır. Bununla birlikte, bu güçlü yapının daha da etkili olabilmesi için etkinliklere katılımı düşük olan öğrencilerin ayrıca izlenmesi ve kapsayıcı yönlendirmelerin sürdürülmesi önem taşımaktadır.</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Gözlem Alanı</th><th>Durum</th><th>Aidiyet Açısından Değerlendirme</th></tr></thead><tbody><tr><td>Kültürel / sportif temsil</td><td>Gezi, spor, yarışma ve performans içerikli fotoğraflar bulunmaktadır.</td><td>Öğrencilerin farklı ilgi alanlarıyla okulu temsil etmesi, aidiyet duygusunu ve sorumluluk bilincini artırır.</td></tr><tr><td>Kulüp ve yarışma çeşitliliği</td><td>Dart, pi günü, kimya, müzik, İngilizce ve satranç gibi farklı yarışma duyuruları görülmektedir.</td><td>Farklı yetenek alanlarının desteklenmesi öğrencilerin okulda kendilerine uygun bir yer bulmasını kolaylaştırır.</td></tr></tbody></table></div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 8 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_08_foto_01.jpeg"/><figcaption>Sayfa 8 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 8 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_08_foto_02.jpeg"/><figcaption>Sayfa 8 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-09">
+<div class="section-head">
+<span class="page-badge">Sayfa 9 / 29</span>
+<h2>6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>6.1. Okul Kültürü ve Ortak Kimlik Çalışmaları</h3>
+<p>Okul kültürü, öğrencilerin aynı kurumsal yapı içinde ortak değerler, semboller ve yaşantılar etrafında birleşmesini sağlayan temel unsurlardan biridir. Okul binası, bayrak, tören alanı, sınıf panoları, okul bahçesi ve birlikte gerçekleştirilen kutlama/tören süreçleri öğrencilerde ortak kimlik bilincini destekler.</p>
+<p>Okul kültürü ve ortak kimlik - tören/ortak alan görseli</p>
+<p>Okul binası, bayrak ve ortak kimlik görseli</p>
+<p>Fotoğraflarda okul binasının, bayrağın, tören ortamının ve toplu öğrenci görüntülerinin yer alması; aidiyetin yalnızca bireysel bir duygu olmadığını, aynı zamanda ortak bir okul yaşantısı içinde geliştiğini göstermektedir. Öğrenciler aynı mekânda, aynı semboller altında ve aynı etkinlik atmosferinde buluştuğunda okulun bir parçası olma duygusu güçlenir.</p>
+<p>gösterir.</p>
+<ul><li>Ortak törenler öğrencilerde birlik ve okul kimliği duygusunu güçlendirir.</li><li>Okul binası ve bayrak gibi semboller, öğrencinin kurumsal kimliği somut biçimde algılamasını sağlar.</li><li>Toplu fotoğraflar, öğrencilerin okul ortamında birlikte görünür olduğunu ve sosyal varlıklarının desteklendiğini</li><li>Okul kültürünü temsil eden etkinlikler öğrencinin “ben bu okulun bir parçasıyım” düşüncesini pekiştirir.</li></ul>
+<h3>6.2. Sosyal Etkinlikler ve Grup Bütünlüğü</h3>
+<p>Sosyal etkinlikler, öğrencilerin ders dışı ortamlarda birbirleriyle iletişim kurmasına, ortak anılar oluşturmasına ve akran ilişkilerini güçlendirmesine imkân tanır. Fotoğraflarda öğrencilerin gezilerde, sınıf/okul etkinliklerinde ve birlikte yapılan sosyal çalışmalarda yer aldığı görülmektedir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 9 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_09_foto_01.jpeg"/><figcaption>Sayfa 9 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 9 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_09_foto_02.jpeg"/><figcaption>Sayfa 9 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-10">
+<div class="section-head">
+<span class="page-badge">Sayfa 10 / 29</span>
+<h2>6.3. Sportif Etkinlikler ve Okulu Temsil</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Sosyal etkinlik ve grup bütünlüğü - gezi ortamı</p>
+<p>Sosyal etkinlikte öğrenci-öğretmen etkileşimi</p>
+<p>Bu tür etkinlikler özellikle okula yeni başlayan, sınıf içinde kendini ifade etmekte zorlanan veya sosyal ilişkilerde çekingen davranan öğrenciler için koruyucu rehberlik işlevi taşır. Sosyal etkinlikler öğrencinin okul algısını yalnızca ders ve sınav merkezli olmaktan çıkarır; okulu arkadaşlık, dayanışma ve birlikte üretme alanı olarak görmesini sağlar.</p>
+<ul><li>Grup etkinlikleri öğrenciler arasında güven ve dayanışmayı artırır.</li><li>Ortak gezi ve etkinlikler öğrencilerde kalıcı olumlu okul anıları oluşturur.</li><li>Sosyal katılımı artan öğrencilerin okula devam ve okul içi uyum süreçleri desteklenir.</li><li>Öğretmen-öğrenci iletişimi sınıf dışı ortamlarda daha doğal ve destekleyici hale gelir.</li></ul>
+<h3>6.3. Sportif Etkinlikler ve Okulu Temsil</h3>
+<p>Sportif etkinlikler, öğrencilerin disiplin, takım çalışması, hedef belirleme, mücadele etme ve okulu temsil etme becerilerini geliştiren önemli alanlardır. Spor karşılaşmaları ve derece/ödül görüntüleri, öğrencilerin okul adına sorumluluk aldığını ve başarılarının görünür kılındığını göstermektedir.</p>
+<p>Sportif başarı ve derece görünürlüğü</p>
+<p>Takım çalışması ve okul temsil bilinci</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 10 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_10_foto_01.jpeg"/><figcaption>Sayfa 10 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 10 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_10_foto_02.jpeg"/><figcaption>Sayfa 10 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 10 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_10_foto_03.jpeg"/><figcaption>Sayfa 10 / Fotoğraf 3</figcaption></figure><figure class="photo-card"><img alt="Sayfa 10 fotoğraf 4" class="zoomable" loading="lazy" src="images/sayfa_10_foto_04.jpeg"/><figcaption>Sayfa 10 / Fotoğraf 4</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-11">
+<div class="section-head">
+<span class="page-badge">Sayfa 11 / 29</span>
+<h2>6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Okulu temsil eden öğrenciler yalnızca bireysel başarı elde etmekle kalmaz; aynı zamanda okul kimliğini dış ortamlarda taşır. Bu durum öğrencide sorumluluk, gurur ve aidiyet duygusunu güçlendirir. Takım halinde kazanılan başarılar ise sınıf ve okul düzeyinde ortak sevinç oluşturarak okul iklimini olumlu etkiler.</p>
+<ul><li>Takım çalışması öğrencilerin ortak hedef doğrultusunda hareket etmesini sağlar.</li><li>Sportif başarıların duyurulması, diğer öğrenciler için olumlu model oluşturur.</li><li>Ödül ve derece süreçleri öğrencinin emeğinin okul tarafından fark edildiğini gösterir.</li><li>Spor faaliyetleri öğrencilerde saygı, emek, disiplin ve sportmenlik değerlerini geliştirir.</li></ul>
+<h3>6.4. Kültürel Geziler ve Yaşantı Temelli Öğrenme</h3>
+<p>Kültürel geziler, öğrencilerin sınıf dışı öğrenme ortamlarında bilgi edinmesini, arkadaşlarıyla ortak deneyim yaşamasını ve öğretmenleriyle daha doğal iletişim kurmasını sağlar. Müze, tarihi alan, kültürel mekân ve sanat ortamlarında gerçekleştirilen çalışmalar öğrencinin okul yaşantısını zenginleştirir.</p>
+<p>Kültürel gezi ve yaşantı temelli öğrenme</p>
+<p>Sanatsal/kültürel ortamda ortak deneyim</p>
+<p>Bu görseller, okulun öğrencilerin gelişimini yalnızca derslik içinde değil, okul dışı öğrenme yaşantılarıyla da desteklediğini göstermektedir. Gezi ortamları öğrencilerde kültürel farkındalık oluştururken, birlikte hareket etme ve ortak deneyim yaşama yoluyla aidiyet duygusunu da güçlendirir.</p>
+<ul><li>Gezi ortamları öğrencilerin okul dışı sosyal bağlarını güçlendirir.</li><li>Kültürel mekânlar öğrencilerin ortak tarih, sanat ve çevre bilincini destekler.</li><li>Okul dışında yaşanan olumlu deneyimler öğrencinin okula yönelik algısını güçlendirir.</li><li>Farklı sınıflardan öğrencilerin bir araya gelmesi okul geneli sosyal etkileşimi artırır.</li></ul>
+<h3>6.5. Sanatsal, Akademik ve Yarışma Etkinlikleri</h3>
+<p>Sanatsal ve akademik etkinlikler, öğrencilerin farklı yetenek alanlarında kendilerini ifade etmelerine imkân tanır. Çizim çalışmaları, bilimsel yarışmalar, dart turnuvaları, proje/ürün örnekleri ve afiş duyuruları okulun çok yönlü öğrenci gelişimini desteklediğini göstermektedir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 11 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_11_foto_01.jpeg"/><figcaption>Sayfa 11 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 11 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_11_foto_02.jpeg"/><figcaption>Sayfa 11 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-12">
+<div class="section-head">
+<span class="page-badge">Sayfa 12 / 29</span>
+<h2>Sanatsal üretim ve bireysel yetenek görünürlüğü</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Sanatsal üretim ve bireysel yetenek görünürlüğü</p>
+<p>Akademik yarışma duyurusu ve katılım çağrısı</p>
+<p>Aidiyet duygusu yalnızca akademik başarıyla sınırlı değildir. Öğrencinin sanat, spor, bilim, zihin oyunları, dil, müzik veya sosyal etkinliklerde kendisine uygun bir alan bulması, okulda kabul gördüğünü ve değerli olduğunu hissetmesini sağlar.</p>
+<p>Dart turnuvası duyurusu ve sosyal katılım</p>
+<p>Akademik proje/yarışma örneği</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 12 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_12_foto_01.jpeg"/><figcaption>Sayfa 12 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 12 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_12_foto_02.jpeg"/><figcaption>Sayfa 12 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 12 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_12_foto_03.jpeg"/><figcaption>Sayfa 12 / Fotoğraf 3</figcaption></figure><figure class="photo-card"><img alt="Sayfa 12 fotoğraf 4" class="zoomable" loading="lazy" src="images/sayfa_12_foto_04.jpeg"/><figcaption>Sayfa 12 / Fotoğraf 4</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-13">
+<div class="section-head">
+<span class="page-badge">Sayfa 13 / 29</span>
+<h2>6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><ul><li>Yarışmalar öğrencilerin güçlü yönlerini fark etmelerine katkı sağlar.</li><li>Sanatsal çalışmalar öğrencinin üretme ve sergilenme ihtiyacını destekler.</li><li>Akademik yarışmalar olumlu rekabet kültürü oluşturur.</li><li>Etkinlik çeşitliliği, daha fazla öğrencinin okul yaşamına katılmasına imkân tanır.</li></ul>
+<h3>6.6. Rehberlik, Bilgilendirme ve Önleyici Çalışmalar</h3>
+<p>Rehberlik ve bilgilendirme çalışmaları, öğrencilerin okul içinde güvenli, destekleyici ve anlaşılır bir sistem bulunduğunu hissetmelerine katkı sağlar. Toplantı, sınıf içi çalışma, bilgilendirme ve pano faaliyetleri öğrencilerin sosyal, duygusal ve akademik ihtiyaçlarını fark etmeye yönelik önemli araçlardır.</p>
+<p>Rehberlik/bilgilendirme çalışması</p>
+<p>Okul panosu ve değerler eğitimi çalışması</p>
+<p>Önleyici rehberlik yaklaşımı, sorun ortaya çıktıktan sonra müdahale etmek yerine öğrenciyi erken dönemde desteklemeyi hedefler. Devamsızlık, sosyal içe kapanma, akran ilişkilerinde sorun yaşama veya okul uyumunda güçlük gibi durumlarda rehberlik çalışmaları okuldan kopmayı azaltan önemli koruyucu süreçlerdir.</p>
+<ul><li>Rehberlik çalışmaları öğrencinin okul içinde yalnız olmadığını hissetmesini sağlar.</li><li>Bilgilendirme toplantıları okul-aile-öğrenci iş birliğini güçlendirir.</li><li>Pano çalışmaları okulun değerler sistemini görünür hale getirir.</li><li>Risk altındaki öğrencilerin erken izlenmesi okul bağlılığını korumaya yardımcı olur.</li></ul>
+<h3>7. 19 Mayıs Gençlik ve Spor Bayramı Online Satranç Turnuvası</h3>
+<p>Online Satranç Turnuvası, öğrencilerin okul çatısı altında ortak bir hedef etrafında buluşmasını destekleyen önemli bir kulüp çalışmasıdır. Online yürütülmesi, öğrencilerin okul saatleri dışında da okul kimliğiyle etkinliğe katılmasına olanak tanımaktadır.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 13 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_13_foto_01.jpeg"/><figcaption>Sayfa 13 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 13 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_13_foto_02.jpeg"/><figcaption>Sayfa 13 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-14">
+<div class="section-head">
+<span class="page-badge">Sayfa 14 / 29</span>
+<h2>Online satranç turnuvası duyurusu</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Online satranç turnuvası duyurusu</p>
+<p>Dart turnuvası duyurusu</p>
+<p>Turnuva; öğrencilerde süreklilik, sorumluluk, adil oyun, sportmenlik ve zihinsel beceri gelişimini destekler. Katılımın takım sistemi üzerinden yürütülmesi, öğrencilerin bireysel performanslarını okul kimliği içinde görünür hale getirir. Ödül ve sertifika uygulaması ise öğrencilerin emeklerinin takdir edilmesine katkı sağlar.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 14 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_14_foto_01.jpeg"/><figcaption>Sayfa 14 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 14 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_14_foto_02.jpeg"/><figcaption>Sayfa 14 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 14 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_14_foto_03.jpeg"/><figcaption>Sayfa 14 / Fotoğraf 3</figcaption></figure><figure class="photo-card"><img alt="Sayfa 14 fotoğraf 4" class="zoomable" loading="lazy" src="images/sayfa_14_foto_04.jpeg"/><figcaption>Sayfa 14 / Fotoğraf 4</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-15">
+<div class="section-head">
+<span class="page-badge">Sayfa 15 / 29</span>
+<h2>8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Pi Günü yarışması duyurusu Kimya yarışması duyurusu</p>
+<ul><li>Online satranç turnuvası, dijital ortamda okul aidiyetini sürdüren örnek bir çalışmadır.</li><li>Süreç temelli turnuva yapısı öğrencide devamlılık ve takip bilinci oluşturur.</li><li>Adil oyun kuralları etik davranış, dürüstlük ve sportmenlik değerlerini güçlendirir.</li><li>Turnuva sonuçlarının duyurulması başarıların görünür kılınmasına katkı sağlar.</li></ul>
+<h3>8. Öğrenci Aidiyetini Destekleyen Temel Unsurlar</h3>
+<p>Öğrenci aidiyetini destekleyen temel unsurlar; öğrencinin fark edilmesi, olumlu davranışlarının takdir edilmesi, okul içinde en az bir sosyal gruba dahil olması, başarılarının görünür kılınması ve güvenli iletişim ortamının sürdürülmesidir. Müzik, İngilizce, bilim, spor ve zihin oyunları gibi farklı etkinlik alanları öğrencilerin kendilerine uygun bir okul içi kimlik geliştirmesine yardımcı olur.</p>
+<p>Müzik yarışması duyurusu</p>
+<p>İngilizce yarışması duyurusu</p>
+<ul><li>Öğrencinin öğretmenleri tarafından fark edilmesi ve olumlu davranışlarının takdir edilmesi aidiyeti artırır.</li><li>Öğrencinin okul içinde bir kulüp, takım, yarışma veya sosyal gruba dahil olması bağ kurmasını kolaylaştırır.</li><li>Farklı alanlarda başarıların duyurulması okul kültürünü güçlendirir.</li><li>Kapsayıcı iletişim dili, sınıf içinde dışlanma riskini azaltır.</li><li>Okul-aile iş birliği öğrencinin devam, uyum ve motivasyon süreçlerini destekler.</li></ul>
+<h3>9. Değerlendirme</h3>
+<p>Fotoğraflar bir bütün olarak değerlendirildiğinde okulda öğrencilerin farklı alanlarda görünür oldukları, etkinliklere katıldıkları, okul dışı öğrenme yaşantıları edindikleri, yarışma ve spor ortamlarında okul kimliğini temsil ettikleri</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 15 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_15_foto_01.jpeg"/><figcaption>Sayfa 15 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 15 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_15_foto_02.jpeg"/><figcaption>Sayfa 15 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-16">
+<div class="section-head">
+<span class="page-badge">Sayfa 16 / 29</span>
+<h2>10. Rehberlik Açısından Güçlü Yönler</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>görülmektedir. Bu çeşitlilik, aidiyet duygusunun tek bir etkinlikle değil, öğrencinin okul yaşamının farklı alanlarında kendine yer bulmasıyla geliştiğini göstermektedir.</p>
+<p>Toplu etkinlik ve başarı görünürlüğü</p>
+<p>Öğrenci temsil ve etkinlik katılımı</p>
+<p>Toplu fotoğraflar, okul törenleri, geziler, yarışma duyuruları, sportif başarılar, sınıf/rehberlik çalışmaları ve kulüp faaliyetleri öğrencilerin ortak okul deneyimi yaşadığını göstermektedir. Bu deneyimler öğrencinin okula yönelik olumlu duygularını güçlendirirken, okulun kapsayıcı ve çok yönlü yapısını da görünür kılar.</p>
+<p>koymaktadır.</p>
+<ul><li>Fotoğraflar okulda farklı öğrenci profillerine hitap eden etkinliklerin bulunduğunu göstermektedir.</li><li>Görseller, öğrencilerin yalnızca ders ortamında değil sosyal ve kültürel ortamlarda da desteklendiğini ortaya</li><li>Başarı ve katılımın görünür kılınması öğrencilerin okul tarafından fark edildiğini hissetmelerine yardımcı olur.</li><li>Fotoğraf arşivi, yıl sonu rehberlik raporları için nitel veri kaynağı olarak kullanılabilir.</li></ul>
+<h3>10. Rehberlik Açısından Güçlü Yönler</h3>
+<p>Raporun 6-10. bölümleri birlikte değerlendirildiğinde okulun rehberlik açısından güçlü yönleri açık biçimde görülmektedir. Öğrencilerin sosyal, sportif, kültürel, sanatsal, akademik ve zihinsel alanlarda desteklenmesi; okulun sadece akademik başarıya odaklanan bir yapı olmadığını, öğrenciyi bütüncül olarak ele aldığını göstermektedir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 16 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_16_foto_01.jpeg"/><figcaption>Sayfa 16 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 16 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_16_foto_02.jpeg"/><figcaption>Sayfa 16 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-17">
+<div class="section-head">
+<span class="page-badge">Sayfa 17 / 29</span>
+<h2>11. Geliştirilmesi Gereken Alanlar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Takım/grup aidiyeti</p>
+<p>Ödül ve derece süreci</p>
+<p>katkı sağlamaktadır.</p>
+<ul><li>Okulda öğrencilerin farklı alanlarda kendilerini gösterebildiği çok yönlü etkinlikler yürütülmektedir.</li><li>Grup halinde yapılan etkinlikler akran ilişkilerini güçlendirmektedir.</li><li>Başarıların görünür kılınması öğrencilerin okul kimliğini sahiplenmesini desteklemektedir.</li><li>Okul dışı öğrenme ortamları öğrencilerin yaşam dünyasını zenginleştirmektedir.</li><li>Online satranç turnuvası gibi dijital etkinlikler öğrencilerin okul aidiyetini okul saatleri dışında da sürdürmesine</li><li>Rehberlik, bilgilendirme ve pano çalışmaları okulun önleyici rehberlik kapasitesini güçlendirmektedir.</li></ul>
+<h3>11. Geliştirilmesi Gereken Alanlar</h3>
+<p>Aidiyet duygusunu geliştirmeye yönelik çalışmaların güçlü bir zemine sahip olduğu görülmekle birlikte, bu çalışmaların daha sistemli, kapsayıcı ve izlenebilir hale getirilmesi önem taşımaktadır. Etkinliklere katılım sağlayan öğrencilerin görünür kılınması kadar, etkinliklere katılımı sınırlı kalan öğrencilerin de belirlenmesi gerekir. Çünkü aidiyet çalışmasının asıl hedeflerinden biri, okul yaşamından uzaklaşma riski taşıyan öğrencileri yeniden okul iklimine dahil etmektir. Geliştirilmesi gereken alanlar yalnızca eksiklik olarak değil, okulun mevcut güçlü yapısını daha ileriye taşıyacak fırsatlar olarak değerlendirilmelidir. Özellikle devamsızlık eğilimi gösteren, sosyal olarak içe kapanan, sınıf içi akran ilişkilerinde zorlanan veya okul etkinliklerine katılmakta isteksiz olan öğrenciler için rehberlik temelli izleme mekanizması güçlendirilmelidir.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 17 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_17_foto_01.jpeg"/><figcaption>Sayfa 17 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 17 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_17_foto_02.jpeg"/><figcaption>Sayfa 17 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-18">
+<div class="section-head">
+<span class="page-badge">Sayfa 18 / 29</span>
+<h2>11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Rehberlik ve bilgilendirme çalışmaları: öğrenci desteğinin görünür hale gelmesi</p>
+<p>Öğrenci görüşmesi ve küçük grup çalışması: bireysel izleme ihtiyacını gösteren kanıt</p>
+<h3>11.1. Katılımı Düşük Öğrencilerin Belirlenmesi</h3>
+<p>Okul genelinde düzenlenen etkinlikler çok sayıda öğrenciye ulaşsa da bazı öğrencilerin bu süreçlerde daha geri planda kalabileceği unutulmamalıdır. Bu nedenle sınıf rehber öğretmenleri, kulüp danışmanları ve rehberlik servisi arasında düzenli bilgi akışı sağlanmalıdır. Hangi öğrencinin hangi etkinliklere katıldığı, hangi öğrencinin sürekli dışarıda kaldığı ve hangi öğrencinin sosyal bağ kurmakta zorlandığı sınıf düzeyinde izlenmelidir.</p>
+<p>izlenmelidir.</p>
+<ul><li>Etkinliklere hiç katılmayan veya çok sınırlı katılan öğrenciler sınıf bazında belirlenmelidir.</li><li>Devamsızlık riski bulunan öğrencilerin sosyal etkinliklere yönlendirilmesi için bireysel görüşmeler yapılmalıdır.</li><li>Sınıf içinde yalnız kalan, akran gruplarına dahil olmakta zorlanan öğrenciler rehberlik servisi tarafından</li><li>Katılımı artırmak için öğrencinin ilgi alanına uygun kulüp, yarışma veya sosyal çalışma önerilmelidir.</li></ul>
+<p>Toplu bilgilendirme ortamı: okul genelinde izleme ve yönlendirme fırsatı</p>
+<p>Değerler panosu: ortak okul kültürünün görünür destek alanı</p>
+<h3>11.2. Kayıt ve Değerlendirme Sisteminin Güçlendirilmesi</h3>
+<p>Fotoğraf ve etkinlik kayıtları yalnızca arşiv amacıyla değil, rehberlik ve okul gelişim değerlendirmelerinde kullanılabilecek biçimde düzenlenmelidir. Her etkinlik sonunda katılımcı sınıflar, etkinlik amacı, ulaşılan öğrenci</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 18 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_18_foto_01.jpeg"/><figcaption>Sayfa 18 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 18 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_18_foto_02.jpeg"/><figcaption>Sayfa 18 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 18 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_18_foto_03.jpeg"/><figcaption>Sayfa 18 / Fotoğraf 3</figcaption></figure><figure class="photo-card"><img alt="Sayfa 18 fotoğraf 4" class="zoomable" loading="lazy" src="images/sayfa_18_foto_04.jpeg"/><figcaption>Sayfa 18 / Fotoğraf 4</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-19">
+<div class="section-head">
+<span class="page-badge">Sayfa 19 / 29</span>
+<h2>12. Önerilen Yeni Çalışmalar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>grubu, gözlenen kazanımlar ve geliştirilmesi gereken noktalar kısa bir form ile kayıt altına alınabilir. Bu uygulama, yıl sonunda okul aidiyeti çalışmalarının daha somut verilerle değerlendirilmesini sağlar. Gelişim Alanı Önerilen Uygulama Beklenen Katkı Katılım takibi Etkinlik sonrası kısa katılım listesi ve sınıf bazlı gözlem formu tutulması Katılımı düşük öğrencilerin erken fark edilmesi Etkinlik sonrası değerlendirme Öğrencilerden kısa duygu-düşünce formu alınması Etkinliğin aidiyet etkisinin görünür hale gelmesi Fotoğraf arşivi Fotoğrafların etkinlik türüne ve tarihe göre dosyalanması Yıl sonu raporlamasının güçlenmesi Rehberlik iş birliği Sınıf rehber öğretmeni-rehberlik servisi arasında düzenli bilgi paylaşımı Riskli öğrenciler için erken müdahale Kapsayıcı duyuru Etkinliklerin tüm sınıflara eşit ve anlaşılır şekilde duyurulması Daha dengeli öğrenci katılımı</p>
+<h3>12. Önerilen Yeni Çalışmalar</h3>
+<p>Okul aidiyetini güçlendirmek için mevcut etkinlik çeşitliliğinin korunması ve bunun yanında öğrencilerin aktif rol alacağı yeni çalışmaların planlanması önerilmektedir. Önerilen çalışmalar, öğrencinin okulda görünür olmasını, sorumluluk almasını, akranlarıyla olumlu bağ kurmasını ve okul kültürünü sahiplenmesini hedeflemelidir. Yeni çalışmalar planlanırken yalnızca yüksek başarı gösteren öğrenciler değil, okul yaşamına katılımı sınırlı olan öğrenciler de dikkate alınmalıdır. Bu nedenle her çalışma farklı öğrenci profillerine hitap edecek biçimde çeşitlendirilmelidir. Sosyal, sportif, sanatsal, akademik ve dijital katılım alanları birlikte yürütülürse aidiyet duygusu daha geniş öğrenci grubuna ulaşabilir.</p>
+<p>Dart turnuvası: farklı ilgi alanlarına hitap eden sosyal katılım örneği</p>
+<p>Online satranç turnuvası: dijital aidiyet ve süreklilik sağlayan kulüp çalışması</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Gelişim Alanı</th><th>Önerilen Uygulama</th><th>Beklenen Katkı</th></tr></thead><tbody><tr><td>Katılım takibi</td><td>Etkinlik sonrası kısa katılım listesi ve sınıf bazlı gözlem formu tutulması</td><td>Katılımı düşük öğrencilerin erken fark edilmesi</td></tr><tr><td>Etkinlik sonrası değerlendirme</td><td>Öğrencilerden kısa duygu-düşünce formu alınması</td><td>Etkinliğin aidiyet etkisinin görünür hale gelmesi</td></tr><tr><td>Fotoğraf arşivi</td><td>Fotoğrafların etkinlik türüne ve tarihe göre dosyalanması</td><td>Yıl sonu raporlamasının güçlenmesi</td></tr><tr><td>Rehberlik iş birliği</td><td>Sınıf rehber öğretmeni-rehberlik servisi arasında düzenli bilgi paylaşımı</td><td>Riskli öğrenciler için erken müdahale</td></tr><tr><td>Kapsayıcı duyuru</td><td>Etkinliklerin tüm sınıflara eşit ve anlaşılır şekilde duyurulması</td><td>Daha dengeli öğrenci katılımı</td></tr></tbody></table></div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 19 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_19_foto_01.jpeg"/><figcaption>Sayfa 19 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 19 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_19_foto_02.jpeg"/><figcaption>Sayfa 19 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-20">
+<div class="section-head">
+<span class="page-badge">Sayfa 20 / 29</span>
+<h2>12.1. Yeni Çalışmaların Uygulama İlkeleri</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Çalışma Önerisi Açıklama Aidiyet Katkısı Okul Aidiyet Panosu Öğrencilerin okulda kendilerini ait hissettiren anıları, başarıları ve olumlu deneyimleri paylaşacağı pano hazırlanabilir. Öğrencinin okul içinde görünür olmasını sağlar. Ben Bu Okulun Bir Parçasıyım Etkinliği Öğrencilerden okulda kendilerini değerli hissettiren durumları yazmaları istenebilir. Öğrencinin okul algısını olumlu yönde güçlendirir. Sınıf Temsil ve Sorumluluk Görevleri Her öğrencinin dönem içinde en az bir sınıf/okul görevinde yer alması sağlanabilir. Pasif öğrencilerin aktif rol almasına katkı sağlar. Akran Destek Grubu Yeni başlayan veya uyum sorunu yaşayan öğrencilere gönüllü akran desteği sağlanabilir. Okula uyum sürecini kolaylaştırır. Etkinlik Sonrası Yansıtma Formu Geziler, yarışmalar ve sosyal etkinliklerden sonra öğrenciler kısa değerlendirme yapabilir. Etkinliklerin öğrenci üzerindeki etkisi görünür hale gelir. Kulüp ve Yetenek Haritası Öğrencilerin ilgi alanları belirlenerek uygun kulüp veya yarışmaya yönlendirme yapılabilir. Öğrencinin kendine uygun alan bulmasını kolaylaştırır.</p>
+<p>Pi Günü yarışması: akademik yaratıcılığı destekleyen çalışma</p>
+<p>Kimya yarışması: akademik katılım ve sınıf motivasyonunu artıran çalışma</p>
+<h3>12.1. Yeni Çalışmaların Uygulama İlkeleri</h3>
+<ul><li>Etkinlikler yalnızca belirli öğrenci gruplarına değil, farklı ilgi ve yeteneklere sahip tüm öğrencilere açık olmalıdır.</li><li>Duyurular sınıf rehber öğretmenleri, okul panoları ve dijital kanallar üzerinden düzenli yapılmalıdır.</li><li>Her etkinlik sonunda katılım ve kazanım değerlendirmesi kısa biçimde kayıt altına alınmalıdır.</li></ul></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Çalışma Önerisi</th><th>Açıklama</th><th>Aidiyet Katkısı</th></tr></thead><tbody><tr><td>Okul Aidiyet Panosu</td><td>Öğrencilerin okulda kendilerini ait hissettiren anıları, başarıları ve olumlu deneyimleri paylaşacağı pano hazırlanabilir.</td><td>Öğrencinin okul içinde görünür olmasını sağlar.</td></tr><tr><td>Ben Bu Okulun Bir Parçasıyım Etkinliği</td><td>Öğrencilerden okulda kendilerini değerli hissettiren durumları yazmaları istenebilir.</td><td>Öğrencinin okul algısını olumlu yönde güçlendirir.</td></tr><tr><td>Sınıf Temsil ve Sorumluluk Görevleri</td><td>Her öğrencinin dönem içinde en az bir sınıf/okul görevinde yer alması sağlanabilir.</td><td>Pasif öğrencilerin aktif rol almasına katkı sağlar.</td></tr><tr><td>Akran Destek Grubu</td><td>Yeni başlayan veya uyum sorunu yaşayan öğrencilere gönüllü akran desteği sağlanabilir.</td><td>Okula uyum sürecini kolaylaştırır.</td></tr><tr><td>Etkinlik Sonrası Yansıtma Formu</td><td>Geziler, yarışmalar ve sosyal etkinliklerden sonra öğrenciler kısa değerlendirme yapabilir.</td><td>Etkinliklerin öğrenci üzerindeki etkisi görünür hale gelir.</td></tr><tr><td>Kulüp ve Yetenek Haritası</td><td>Öğrencilerin ilgi alanları belirlenerek uygun kulüp veya yarışmaya yönlendirme yapılabilir.</td><td>Öğrencinin kendine uygun alan bulmasını kolaylaştırır.</td></tr></tbody></table></div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 20 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_20_foto_01.jpeg"/><figcaption>Sayfa 20 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 20 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_20_foto_02.jpeg"/><figcaption>Sayfa 20 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-21">
+<div class="section-head">
+<span class="page-badge">Sayfa 21 / 29</span>
+<h2>13. Sonuç ve Genel Değerlendirme</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><ul><li>Öğrencilerin sadece katılımcı değil, planlama ve yürütme sürecinde görev alan bireyler olması desteklenmelidir.</li><li>Ödül, sertifika, teşekkür belgesi ve okul duyuruları ile öğrencilerin emekleri görünür kılınmalıdır.</li></ul>
+<p>Müzik yarışması: sanatsal ifade ve okul içi görünürlük</p>
+<p>İngilizce yarışması: dil becerisi ve özgüven gelişimi</p>
+<h3>13. Sonuç ve Genel Değerlendirme</h3>
+<p>Aidiyet duygusunu geliştirmeye yönelik çalışmaların öğrencilerin okula uyumunu, sosyal ilişkilerini, sınıf içi katılımını, okul kurallarını benimsemesini ve okul kimliğini sahiplenmesini desteklediği değerlendirilmektedir. Fotoğraflar ve etkinlik duyuruları, okulda farklı öğrenci profillerine hitap eden sosyal, sportif, kültürel, sanatsal, akademik ve kulüp temelli faaliyetlerin yürütüldüğünü göstermektedir. Bu çalışmaların en güçlü yönü, öğrencilerin sadece ders ortamında değil, okulun farklı yaşam alanlarında da görünür hale gelmesidir. Törenler, geziler, yarışmalar, rehberlik çalışmaları, panolar ve kulüp etkinlikleri öğrencilerin okul içinde farklı roller üstlenmesine katkı sağlamaktadır. Böylece öğrenci, okulun yalnızca akademik başarı bekleyen bir kurum değil, kendisini sosyal ve duygusal olarak da destekleyen bir yapı olduğunu hisseder.</p>
+<p>Toplu rehberlik çalışması: okulun destekleyici ve yönlendirici rolü</p>
+<p>Değerler panosu: ortak kültürün günlük okul yaşamına yansıması</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 21 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_21_foto_01.jpeg"/><figcaption>Sayfa 21 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 21 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_21_foto_02.jpeg"/><figcaption>Sayfa 21 / Fotoğraf 2</figcaption></figure><figure class="photo-card"><img alt="Sayfa 21 fotoğraf 3" class="zoomable" loading="lazy" src="images/sayfa_21_foto_03.jpeg"/><figcaption>Sayfa 21 / Fotoğraf 3</figcaption></figure><figure class="photo-card"><img alt="Sayfa 21 fotoğraf 4" class="zoomable" loading="lazy" src="images/sayfa_21_foto_04.jpeg"/><figcaption>Sayfa 21 / Fotoğraf 4</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-22">
+<div class="section-head">
+<span class="page-badge">Sayfa 22 / 29</span>
+<h2>13.1. Genel Değerlendirme Maddeleri</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>13.1. Genel Değerlendirme Maddeleri</h3>
+<p>Sonuç olarak mevcut çalışmaların okul aidiyetini güçlendirdiği, ancak bu etkinin daha kalıcı hale gelmesi için katılım verilerinin izlenmesi, etkinlik sonrası değerlendirmelerin alınması ve düşük katılım gösteren öğrencilerin özel olarak desteklenmesi gerektiği değerlendirilmektedir.</p>
+<ul><li>Okulda yürütülen etkinlikler öğrencilerin farklı yönlerini görünür hale getirmektedir.</li><li>Sosyal ve kültürel çalışmalar öğrencilerin akran ilişkilerini güçlendirmektedir.</li><li>Sportif, sanatsal ve akademik yarışmalar öğrencinin kendini ifade etmesine fırsat sunmaktadır.</li><li>Rehberlik çalışmaları öğrencinin kendini güvende ve desteklenmiş hissetmesine katkı sağlamaktadır.</li><li>Online satranç turnuvası gibi dijital etkinlikler, okul aidiyetini okul saatleri dışında da sürdürmektedir.</li><li>Etkinlik kayıtlarının düzenli tutulması, gelecek yıllarda daha güçlü rehberlik raporları hazırlanmasını sağlayacaktır.</li></ul>
+<h3>14. Karar Maddeleri</h3>
+<p>Aidiyet duygusunu geliştirmeye yönelik çalışmaların okul genelinde sistemli ve sürdürülebilir şekilde yürütülmesi amacıyla aşağıdaki karar maddelerinin uygulanması uygun görülmüştür. Karar maddeleri, okul yönetimi, rehberlik servisi, sınıf rehber öğretmenleri, kulüp danışman öğretmenleri ve ilgili paydaşların iş birliğiyle yürütülebilecek biçimde düzenlenmiştir.</p>
+<p>Toplantı ve bilgilendirme ortamı: kararların okul genelinde paylaşılması</p>
+<p>Öğrenci görüşmesi: bireysel takip ve destek kararlarının uygulanması</p>
+<h3>14.1. Uygulanması Önerilen Kararlar</h3>
+<p>karar verilmiştir.</p>
+<p>desteklenmesine karar verilmiştir.</p>
+<ul><li>Aidiyet duygusunu geliştirmeye yönelik rehberlik çalışmalarının yıl boyunca devam ettirilmesine karar verilmiştir.</li><li>Devamsızlık riski bulunan öğrencilerin sınıf rehber öğretmenleri ve rehberlik servisi iş birliğiyle takip edilmesine</li><li>Öğrencilerin okul içi sosyal, kültürel, sportif, sanatsal, akademik ve zihinsel etkinliklere katılımlarının</li><li>Okula uyum problemi yaşayan öğrencilerle bireysel görüşmeler yapılmasına karar verilmiştir.</li></ul></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 22 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_22_foto_01.jpeg"/><figcaption>Sayfa 22 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 22 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_22_foto_02.jpeg"/><figcaption>Sayfa 22 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-23">
+<div class="section-head">
+<span class="page-badge">Sayfa 23 / 29</span>
+<h2>15. Kaynak / Dayanak</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>karar verilmiştir.</p>
+<p>desteklenmesine karar verilmiştir.</p>
+<p>öğrencilere açıklanmasına karar verilmiştir.</p>
+<p>karar verilmiştir. Karar Alanı Sorumlu Birimler İzleme Biçimi Rehberlik ve önleyici çalışmalar Rehberlik servisi, sınıf rehber öğretmenleri Görüşme kayıtları, sınıf gözlemleri, devamsızlık takibi Sosyal-kültürel etkinlikler Okul yönetimi, kulüp danışmanları, sınıf rehber öğretmenleri Katılım listeleri, fotoğraf arşivi, etkinlik değerlendirme formları Sportif ve akademik yarışmalar İlgili öğretmenler, kulüp danışmanları Yarışma sonuçları, duyurular, sertifika ve ödül kayıtları Akran ilişkileri ve uyum Rehberlik servisi, sınıf rehber öğretmenleri Bireysel görüşme, grup çalışması, sınıf içi gözlem Okul-aile iş birliği Okul yönetimi, rehberlik servisi, veliler Veli görüşmeleri ve bilgilendirme notları</p>
+<ul><li>Veli iş birliğinin güçlendirilmesine ve gerekli durumlarda velilerle düzenli bilgilendirme görüşmeleri yapılmasına</li><li>Sınıf içi olumlu iletişim ve akran ilişkilerini destekleyici etkinliklerin uygulanmasına karar verilmiştir.</li><li>Öğrencilerin okul aidiyetini artıracak görev ve sorumluluklar almalarının desteklenmesine karar verilmiştir.</li><li>Satranç turnuvası, zihin oyunları ve okul kulübü çalışmalarının aidiyet geliştirici faaliyetler kapsamında</li><li>Turnuva ve yarışmalarda etik davranış, sportmenlik, adil oyun ve okul kültürüne uygun davranış ilkelerinin</li><li>Çalışmaların rehberlik servisi, sınıf rehber öğretmenleri, okul yönetimi ve ilgili kulüpler iş birliğiyle yürütülmesine</li></ul>
+<h3>15. Kaynak / Dayanak</h3>
+<p>Bu rapor; okul etkinliklerine ait fotoğraf arşivi, okul içi ve okul dışı etkinlik kayıtları, rehberlik çalışmaları, yarışma ve turnuva duyuruları, okul panoları ve öğrenci katılım göstergeleri dikkate alınarak hazırlanmıştır. Kullanılan görseller, öğrencileri tek tek tanımlamak amacıyla değil, okul genelinde yürütülen aidiyet geliştirici çalışmaların kanıtlarını değerlendirmek amacıyla rapora yerleştirilmiştir.</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Karar Alanı</th><th>Sorumlu Birimler</th><th>İzleme Biçimi</th></tr></thead><tbody><tr><td>Rehberlik ve önleyici çalışmalar</td><td>Rehberlik servisi, sınıf rehber öğretmenleri</td><td>Görüşme kayıtları, sınıf gözlemleri, devamsızlık takibi</td></tr><tr><td>Sosyal-kültürel etkinlikler</td><td>Okul yönetimi, kulüp danışmanları, sınıf rehber öğretmenleri</td><td>Katılım listeleri, fotoğraf arşivi, etkinlik değerlendirme formları</td></tr><tr><td>Sportif ve akademik yarışmalar</td><td>İlgili öğretmenler, kulüp danışmanları</td><td>Yarışma sonuçları, duyurular, sertifika ve ödül kayıtları</td></tr><tr><td>Akran ilişkileri ve uyum</td><td>Rehberlik servisi, sınıf rehber öğretmenleri</td><td>Bireysel görüşme, grup çalışması, sınıf içi gözlem</td></tr><tr><td>Okul-aile iş birliği</td><td>Okul yönetimi, rehberlik servisi, veliler</td><td>Veli görüşmeleri ve bilgilendirme notları</td></tr></tbody></table></div>
+<p class="muted">Bu bölümde ayrı çıkarılmış fotoğraf bulunmuyor.</p>
+</article>
+<article class="content-section" id="sayfa-24">
+<div class="section-head">
+<span class="page-badge">Sayfa 24 / 29</span>
+<h2>15.1. Dayanak Olarak Kullanılan Kanıtlar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Kaynak niteliğinde etkinlik duyurusu: online satranç turnuvası</p>
+<p>Kaynak niteliğinde yarışma duyurusu: İngilizce bilgi yarışması</p>
+<h3>15.1. Dayanak Olarak Kullanılan Kanıtlar</h3>
+<p>Turnuvası web duyurusu.</p>
+<p>Kaynakların ortak yönü, okulda öğrencilerin farklı alanlarda görünür olmasını, etkinliklere katılımını ve okul kimliğiyle bağ kurmasını destekleyen çalışmaları belgelemeleridir. Bu nedenle rapor, yalnızca yapılan etkinlikleri sıralayan bir metin değil; aynı zamanda okul iklimi ve öğrenci aidiyeti açısından kanıta dayalı bir değerlendirme belgesi niteliğindedir.</p>
+<ul><li>Okul etkinliklerine ait fotoğraf arşivi.</li><li>Bozyaka Şehit Fethi Bey Anadolu Lisesi Satranç Kulübü 19 Mayıs Gençlik ve Spor Bayramı Online Satranç</li><li>Okul rehberlik hizmetleri kapsamında yürütülen aidiyet, okul iklimi, sosyal katılım ve önleyici rehberlik çalışmaları.</li><li>Okul panoları, sınıf çalışmaları, toplantı ve bilgilendirme etkinlikleri.</li><li>Sportif, sanatsal, akademik ve kültürel yarışma/etkinlik duyuruları.</li></ul>
+<h3>16. ÖĞRENCİLERDEN YARATILAN POZİTİF ETKİ VE AİDİYET</h3>
+<h3>ANALİZİ</h3>
+<p>Okul Geneli Katılım, Ulaşım Oranı ve Rehberlik Açısından Değerlendirme Bu bölüm, rapora ve takip edilen öğrenci kayıtlarına dayalı olarak okul genelinde yürütülen aidiyet artırıcı çalışmaların öğrenciler üzerinde oluşturduğu olumlu etkiyi daha görünür hale getirmek amacıyla hazırlanmıştır. Analiz; 526 kız, 246 erkek olmak üzere toplam 772 öğrenci üzerinden değerlendirilmiş; etkinliklerin öğrenciye ulaşma gücü, aidiyet hissini destekleme düzeyi, sosyal katılımı artırma etkisi ve rehberlik açısından koruyucu işlevi birlikte ele alınmıştır.</p></div>
+
+</div>
+<div class="sub-title">PDF içindeki fotoğraflar</div><div class="gallery"><figure class="photo-card"><img alt="Sayfa 24 fotoğraf 1" class="zoomable" loading="lazy" src="images/sayfa_24_foto_01.jpeg"/><figcaption>Sayfa 24 / Fotoğraf 1</figcaption></figure><figure class="photo-card"><img alt="Sayfa 24 fotoğraf 2" class="zoomable" loading="lazy" src="images/sayfa_24_foto_02.jpeg"/><figcaption>Sayfa 24 / Fotoğraf 2</figcaption></figure></div>
+</article>
+<article class="content-section" id="sayfa-25">
+<div class="section-head">
+<span class="page-badge">Sayfa 25 / 29</span>
+<h2>16.1. Veri Özeti ve Kapsam</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><h3>16.1. Veri Özeti ve Kapsam</h3>
+<p>Gösterge Değer Yorum Toplam öğrenci sayısı 772 Okul geneli aidiyet çalışmalarının doğrudan ya da dolaylı olarak ulaştığı öğrenci evrenini göstermektedir. Kız öğrenci sayısı 526 Etkinlik planlamasında kız öğrencilerin katılım biçimleri, güvenli alan algısı ve sosyal temsil düzeyi ayrıca izlenmelidir. Erkek öğrenci sayısı 246 Sportif ve rekabet temelli etkinliklerde görünürlük yüksek olmakla birlikte sosyal-kültürel etkinliklere dengeli katılım desteklenmelidir. Etkinlik kategorisi 9 Tören/kutlama, kültürel gezi, sportif etkinlik, rehberlik, sanatsal- akademik çalışmalar, satranç, dart, kimya ve biyoloji yarışmaları birlikte değerlendirilmiştir. Veri seti, etkinliklere fiilen katılan öğrenciler ile etkinliklerden dolaylı olarak etkilenen öğrencileri birlikte değerlendirmektedir. Özellikle tören, kutlama, pano, duyuru, okul içi görünürlük ve rehberlik çalışmaları gibi uygulamalar yalnızca etkinliğe aktif katılan öğrencileri değil, okul iklimine maruz kalan tüm öğrencileri de etkileyen yaygın okul kültürü uygulamalarıdır.</p>
+<h3>16.2. Etkinlik Kategorilerine Göre Ulaşım ve Katılım Analizi</h3>
+<p>Etkinlik kategorisi ulaşılan öğrenci Aidiyet etkisi Değerlendirme Tören ve kutlamalar Yaklaşık 700 öğrenci Çok yüksek Okul kimliği, ortak değerler, bayrak, tören düzeni ve birlikte kutlama duygusu sayesinde neredeyse okulun tamamına ulaşan en kapsayıcı etkinlik türüdür. Rehberlik çalışmaları 772 öğrenci Çok yüksek Sınıf sunumları, panolar, bilgilendirme toplantıları ve önleyici çalışmalar yoluyla tüm öğrenci kitlesini kapsar. Özellikle risk altındaki öğrenciler için koruyucu işlev taşır. Kültürel geziler Yaklaşık 180 öğrenci Yüksek Okul dışı öğrenme ortamlarında öğretmen-öğrenci ve öğrenci-öğrenci bağını doğal biçimde güçlendirir. Ortak anı oluşturarak aidiyet duygusunu kalıcı hale getirir. Sportif etkinlikler Yaklaşık 140 öğrenci Yüksek Takım ruhu, temsil, başarı ve disiplin duygusunu geliştirir. Katılımcı sayısı sınırlı olsa da görünürlük etkisi okul geneline yayılır. Sanatsal/akademik etkinlikler Yaklaşık 220 öğrenci Yüksek Portre çizimi, pano, biyoloji, kimya, müzik gibi alanlar öğrencinin kendini ifade etmesini ve okulda fark edilmesini sağlar. Satranç turnuvası Yaklaşık 60 öğrenci Yüksek Dijital ortamda yürütülmesi, okul saatleri dışında da okul kimliğiyle bağ kurulmasına imkân verir. Süreklilik ve etik davranış açısından değerlidir. Dart turnuvası Yaklaşık 50 Orta-yüksek Kız ve erkek kategorilerinin ayrı planlanması fırsat</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Gösterge</th><th>Değer</th><th>Yorum</th></tr></thead><tbody><tr><td>Toplam öğrenci sayısı</td><td>772</td><td>Okul geneli aidiyet çalışmalarının doğrudan ya da dolaylı olarak ulaştığı öğrenci evrenini göstermektedir.</td></tr><tr><td>Kız öğrenci sayısı</td><td>526</td><td>Etkinlik planlamasında kız öğrencilerin katılım biçimleri, güvenli alan algısı ve sosyal temsil düzeyi ayrıca izlenmelidir.</td></tr><tr><td>Erkek öğrenci sayısı</td><td>246</td><td>Sportif ve rekabet temelli etkinliklerde görünürlük yüksek olmakla birlikte sosyal-kültürel etkinliklere dengeli katılım desteklenmelidir.</td></tr><tr><td>Etkinlik kategorisi</td><td>9</td><td>Tören/kutlama, kültürel gezi, sportif etkinlik, rehberlik, sanatsal-akademik çalışmalar, satranç, dart, kimya ve biyoloji yarışmaları birlikte değerlendirilmiştir.</td></tr></tbody></table></div><div class="report-table-wrap"><table class="report-table"><thead><tr><th>Etkinlik kategorisi</th><th>Ulaşılan öğrenci</th><th>Aidiyet etkisi</th><th>Değerlendirme</th></tr></thead><tbody><tr><td>Tören ve kutlamalar</td><td>Yaklaşık 700 öğrenci</td><td>Çok yüksek</td><td>Okul kimliği, ortak değerler, bayrak, tören düzeni ve birlikte kutlama duygusu sayesinde neredeyse okulun tamamına ulaşan en kapsayıcı etkinlik türüdür.</td></tr><tr><td>Rehberlik çalışmaları</td><td>772 öğrenci</td><td>Çok yüksek</td><td>Sınıf sunumları, panolar, bilgilendirme toplantıları ve önleyici çalışmalar yoluyla tüm öğrenci kitlesini kapsar. Özellikle risk altındaki öğrenciler için koruyucu işlev taşır.</td></tr><tr><td>Kültürel geziler</td><td>Yaklaşık 180 öğrenci</td><td>Yüksek</td><td>Okul dışı öğrenme ortamlarında öğretmen-öğrenci ve öğrenci-öğrenci bağını doğal biçimde güçlendirir. Ortak anı oluşturarak aidiyet duygusunu kalıcı hale getirir.</td></tr><tr><td>Sportif etkinlikler</td><td>Yaklaşık 140 öğrenci</td><td>Yüksek</td><td>Takım ruhu, temsil, başarı ve disiplin duygusunu geliştirir. Katılımcı sayısı sınırlı olsa da görünürlük etkisi okul geneline yayılır.</td></tr><tr><td>Sanatsal/akademik etkinlikler</td><td>Yaklaşık 220 öğrenci</td><td>Yüksek</td><td>Portre çizimi, pano, biyoloji, kimya, müzik gibi alanlar öğrencinin kendini ifade etmesini ve okulda fark edilmesini sağlar.</td></tr><tr><td>Satranç turnuvası</td><td>Yaklaşık 60 öğrenci</td><td>Yüksek</td><td>Dijital ortamda yürütülmesi, okul saatleri dışında da okul kimliğiyle bağ kurulmasına imkân verir. Süreklilik ve etik davranış açısından değerlidir.</td></tr><tr><td>Dart turnuvası</td><td>Yaklaşık 50 öğrenci</td><td>Orta-yüksek</td><td>Kız ve erkek kategorilerinin ayrı planlanması fırsat eşitliği algısını güçlendirir. Okul içi rekabeti eğlenceli ve kontrollü hale getirir.</td></tr><tr><td>Kimya yarışması</td><td>Yaklaşık 40 öğrenci</td><td>Orta-yüksek</td><td>Akademik merak, bilimsel düşünme ve sınıf içi motivasyon açısından seçici fakat nitelikli bir etki oluşturur.</td></tr><tr><td>Biyoloji yarışması</td><td>Yaklaşık 40 öğrenci</td><td>Orta-yüksek</td><td>Model üretimi ve yarışma formatı öğrencinin derse aktif katılımını artırır; akademik başarıyı sosyal görünürlükle birleştirir.</td></tr></tbody></table></div>
+</article>
+<article class="content-section" id="sayfa-26">
+<div class="section-head">
+<span class="page-badge">Sayfa 26 / 29</span>
+<h2>16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Etkinlik kategorisi ulaşılan öğrenci Aidiyet etkisi Değerlendirme öğrenci eşitliği algısını güçlendirir. Okul içi rekabeti eğlenceli ve kontrollü hale getirir. Kimya yarışması Yaklaşık 40 öğrenci Orta-yüksek Akademik merak, bilimsel düşünme ve sınıf içi motivasyon açısından seçici fakat nitelikli bir etki oluşturur. Biyoloji yarışması Yaklaşık 40 öğrenci Orta-yüksek Model üretimi ve yarışma formatı öğrencinin derse aktif katılımını artırır; akademik başarıyı sosyal görünürlükle birleştirir.</p>
+<h3>16.3. Etkinliklerin Aidiyet Etki Puanlarına Göre Yorumlanması</h3>
+<p>Etkinlikler 10 üzerinden aidiyet etki puanı ile değerlendirildiğinde, en yüksek etkinin tören/kutlama ve rehberlik çalışmalarında ortaya çıktığı görülmektedir. Bunun temel nedeni bu çalışmaların yalnızca belli bir öğrenci grubuna değil, okulun tamamına yayılan bir atmosfer oluşturmasıdır. Törenler okul kimliğini ve ortak değerleri güçlendirirken, rehberlik çalışmaları öğrencinin okul içinde fark edildiği ve desteklendiği duygusunu pekiştirir. Sıra Etkinlik Aidiyet etki puanı Güçlü katkı alanı 1 Tören / kutlama 9,5 Ortak okul kimliği, yüksek kapsam, milli bütünleşme 2 Rehberlik çalışmaları 8,5 Koruyucu bağ, erken müdahale, öğrenci takibi 3 Sportif etkinlikler 8,8 Başarı görünürlüğü, takım ruhu, temsil duygusu 4 Kültürel geziler 9,0 Sosyal köprü, ortak anı, okul dışı öğrenme 5 Sanatsal / akademik etkinlikler 8,2 Yetenek keşfi, üretkenlik, görünürlük 6 Satranç turnuvası 8,0 Dijital aidiyet, süreklilik, etik rekabet 7 Dart turnuvası 7,5 Fırsat eşitliği, oyunlaştırma, sosyal katılım 8 Kimya yarışması 7,4 Akademik motivasyon, ders bağlantısı 9 Biyoloji yarışması 7,2 Akademik katılım, model üretimi, derse bağlılık Bu sıralama, yalnızca katılımcı sayısına göre yapılmamıştır. Bir etkinliğin aidiyet etkisi; öğrencinin kendini değerli hissetmesi, okul kimliğini sahiplenmesi, öğretmen ve akranlarıyla bağ kurması, başarılarının görünür olması ve etkinliğin okul genelinde olumlu iklim oluşturması gibi ölçütlerle birlikte değerlendirilmiştir.</p>
+<h3>16.4. Kız ve Erkek Öğrenciler Açısından Katılımın Yorumlanması</h3>
+<p>Okul öğrenci dağılımında kız öğrencilerin sayısal ağırlığı daha fazladır. Bu nedenle etkinliklerin planlanmasında yalnızca toplam katılım sayısı değil, kız ve erkek öğrencilerin etkinlik türlerine göre dengeli temsil edilip edilmediği de izlenmelidir. Görsel analizde tören ve rehberlik çalışmalarının her iki gruba da yüksek oranda ulaştığı; sportif, yarışma ve kulüp etkinliklerinde ise katılımın etkinlik türüne göre farklılaşabildiği görülmektedir.</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Sıra</th><th>Etkinlik</th><th>Aidiyet Etki Puanı</th><th>Güçlü Katkı Alanı</th></tr></thead><tbody><tr><td>1</td><td>Tören / kutlama</td><td>9,5</td><td>Ortak okul kimliği, yüksek kapsam, milli bütünleşme</td></tr><tr><td>2</td><td>Rehberlik çalışmaları</td><td>8,5</td><td>Koruyucu bağ, erken müdahale, öğrenci takibi</td></tr><tr><td>3</td><td>Sportif etkinlikler</td><td>8,8</td><td>Başarı görünürlüğü, takım ruhu, temsil duygusu</td></tr><tr><td>4</td><td>Kültürel geziler</td><td>9,0</td><td>Sosyal köprü, ortak anı, okul dışı öğrenme</td></tr><tr><td>5</td><td>Sanatsal / akademik etkinlikler</td><td>8,2</td><td>Yetenek keşfi, üretkenlik, görünürlük</td></tr><tr><td>6</td><td>Satranç turnuvası</td><td>8,0</td><td>Dijital aidiyet, süreklilik, etik rekabet</td></tr><tr><td>7</td><td>Dart turnuvası</td><td>7,5</td><td>Fırsat eşitliği, oyunlaştırma, sosyal katılım</td></tr><tr><td>8</td><td>Kimya yarışması</td><td>7,4</td><td>Akademik motivasyon, ders bağlantısı</td></tr><tr><td>9</td><td>Biyoloji yarışması</td><td>7,2</td><td>Akademik katılım, model üretimi, derse bağlılık</td></tr></tbody></table></div>
+</article>
+<article class="content-section" id="sayfa-27">
+<div class="section-head">
+<span class="page-badge">Sayfa 27 / 29</span>
+<h2>16.5. Rehberlik Açısından Pozitif Etki Alanları</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Kız öğrencilerin sosyal, kültürel, sanatsal ve akademik etkinliklerde görünürlüğünün korunması; sportif ve rekabet temelli alanlarda da desteklenmesi önemlidir.</p>
+<p>Erkek öğrencilerin sportif etkinliklerdeki görünürlüğü olumlu olmakla birlikte, kültürel gezi, rehberlik, sanatsal üretim ve akademik yarışmalara katılımı da teşvik edilmelidir.</p>
+<p>Dart turnuvası gibi kız ve erkek kategorilerinin ayrı planlanması, fırsat eşitliği ve adil temsil açısından olumlu bir örnektir.</p>
+<p>Etkinlik duyurularında sınıf rehber öğretmenleri aracılığıyla her sınıftan dengeli katılım hedeflenmelidir.</p>
+
+<h3>16.5. Rehberlik Açısından Pozitif Etki Alanları</h3>
+<p>Etki alanı Gözlenen/yorumlanan katkı Rehberlik açısından anlamı Okula bağlılık Tören, kutlama, pano ve grup etkinlikleri öğrencinin okulun ortak kimliğine dahil olmasını sağlar. Öğrencinin “bu okulun bir parçasıyım” düşüncesini güçlendirir. Sosyal kabul Geziler, sportif faaliyetler ve yarışmalar öğrencilerin akranlarıyla doğal ilişki kurmasına imkân verir. Yalnızlaşma ve sınıftan kopma riskini azaltır. Başarının görünürlüğü Ödül, derece, sertifika ve duyurular öğrencilerin emeklerinin fark edildiğini gösterir. Özgüven, motivasyon ve okul motivasyonunu artırır. Koruyucu rehberlik Rehberlik sunumları, panolar ve bilgilendirme toplantıları öğrenciyi risk oluşmadan destekler. Devamsızlık, disiplin ve uyum sorunlarını erken fark etmeye yardım eder. Çok yönlü gelişim Sportif, akademik, sanatsal, kültürel ve zihinsel alanlar birlikte desteklenmiştir. Her öğrencinin okulda kendine uygun bir alan bulma ihtimalini artırır. Dijital aidiyet Online satranç turnuvası öğrencilerin okul dışında da okul kimliğiyle etkinliğe katılmasını sağlar. Okul bağlılığının sadece fiziksel mekânla sınırlı olmadığını gösterir.</p>
+<h3>16.6. Etkinlik Bazlı Detaylı Değerlendirme</h3>
+<h3>16.6.1. Tören ve Kutlamalar</h3>
+<p>Tören ve kutlamalar, yaklaşık 700 öğrenciye ulaşan en geniş kapsamlı aidiyet uygulamalarından biridir. Bu etkinliklerde öğrenciler aynı fiziksel ortamda, ortak semboller ve değerler etrafında bir araya gelmektedir. Bayrak, okul bahçesi, resmi tören düzeni, öğrencilerin birlikte yer alması ve ortak kutlama atmosferi öğrencide okul kimliğinin somutlaşmasını sağlar. Bu nedenle tören/kutlama etkinlikleri yalnızca resmi program olarak değil, okul kültürünün öğrenciye aktarıldığı güçlü bir rehberlik ortamı olarak değerlendirilmelidir.</p>
+<h3>16.6.2. Kültürel Geziler</h3>
+<p>Kültürel geziler, yaklaşık 180 öğrenciye ulaşmakla birlikte etkisi katılımcı sayısının ötesindedir. Öğrenciler okul dışında öğretmenleri ve arkadaşlarıyla daha doğal bir iletişim ortamı yakalar. Bu durum öğretmen- öğrenci ilişkisini güçlendirir, akran grupları arasında yeni sosyal köprüler oluşturur ve öğrencinin okulu yalnızca ders yapılan bir yer değil, gelişimini destekleyen bir kurum olarak algılamasına katkı sağlar.</p>
+<h3>16.6.3. Sportif Etkinlikler</h3>
+<p>Sportif etkinlikler yaklaşık 140 öğrenciye doğrudan ulaşmaktadır. Takım ruhu, disiplin, birlikte başarma, okulu temsil etme ve başarıların görünür kılınması sportif faaliyetlerin temel aidiyet katkılarıdır. Katılımcı</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Etki Alanı</th><th>Gözlenen / Yorumlanan Katkı</th><th>Rehberlik Açısından Anlamı</th></tr></thead><tbody><tr><td>Okula bağlılık</td><td>Tören, kutlama, pano ve grup etkinlikleri öğrencinin okulun ortak kimliğine dahil olmasını sağlar.</td><td>Öğrencinin “bu okulun bir parçasıyım” düşüncesini güçlendirir.</td></tr><tr><td>Sosyal kabul</td><td>Geziler, sportif faaliyetler ve yarışmalar öğrencilerin akranlarıyla doğal ilişki kurmasına imkân verir.</td><td>Yalnızlaşma ve sınıftan kopma riskini azaltır.</td></tr><tr><td>Başarının görünürlüğü</td><td>Ödül, derece, sertifika ve duyurular öğrencilerin emeklerinin fark edildiğini gösterir.</td><td>Özgüven, motivasyon ve okul motivasyonunu artırır.</td></tr><tr><td>Koruyucu rehberlik</td><td>Rehberlik sunumları, panolar ve bilgilendirme toplantıları öğrenciyi risk oluşmadan destekler.</td><td>Devamsızlık, disiplin ve uyum sorunlarını erken fark etmeye yardım eder.</td></tr><tr><td>Çok yönlü gelişim</td><td>Sportif, akademik, sanatsal, kültürel ve zihinsel alanlar birlikte desteklenmiştir.</td><td>Her öğrencinin okulda kendine uygun bir alan bulma ihtimalini artırır.</td></tr><tr><td>Dijital aidiyet</td><td>Online satranç turnuvası öğrencilerin okul dışında da okul kimliğiyle etkinliğe katılmasını sağlar.</td><td>Okul bağlılığının sadece fiziksel mekânla sınırlı olmadığını gösterir.</td></tr></tbody></table></div>
+<p class="muted">Bu bölümde ayrı çıkarılmış fotoğraf bulunmuyor.</p>
+</article>
+<article class="content-section" id="sayfa-28">
+<div class="section-head">
+<span class="page-badge">Sayfa 28 / 29</span>
+<h2>16.7. Gelişim Alanları ve Riskli Noktalar</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>sayısı sınırlı olsa da spor başarılarının duyurulması okul genelinde model oluşturur. Böylece etkinliğe katılmayan öğrenciler de okulun ortak başarısını sahiplenebilir.</p>
+<h3>16.6.4. Rehberlik Çalışmaları</h3>
+<p>Rehberlik çalışmaları tüm öğrencileri kapsayan stratejik bir aidiyet unsurudur. Sınıf sunumları, öğrenci görüşmeleri, değerler panosu, bilgilendirme toplantıları ve önleyici çalışmalar öğrencinin okulda takip edildiğini, önemsendiğini ve desteklendiğini hissettirir. Bu çalışmalar özellikle devamsızlık riski, içe kapanma, akran ilişkilerinde güçlük ve okul motivasyonu düşüklüğü yaşayan öğrenciler için koruyucu işleve sahiptir.</p>
+<h3>16.6.5. Sanatsal ve Akademik Etkinlikler</h3>
+<p>Sanatsal ve akademik etkinlikler yaklaşık 220 öğrenciye ulaşmaktadır. Portre çizimi, pano hazırlama, model oluşturma, bilim yarışmaları ve akademik duyurular öğrencinin farklı yönlerini ortaya koymasına imkân verir. Bu alan, yalnızca sınav başarısı yüksek öğrencileri değil; üretme, tasarlama, sunma, araştırma ve ifade etme becerisi olan öğrencileri de görünür kılar.</p>
+<h3>16.6.6. Online Satranç Turnuvası</h3>
+<p>Online satranç turnuvası yaklaşık 60 öğrenciye ulaşmakta; ancak dijital aidiyet açısından özel bir değer taşımaktadır. Öğrencilerin okul saatleri dışında, okul takımı kimliğiyle bir turnuva sürecine katılması süreklilik duygusu oluşturur. İsviçre sistemi, puan birikimi, sertifika ve ödül uygulaması öğrencide takip, sorumluluk, etik rekabet ve sportmenlik davranışlarını destekler.</p>
+<h3>16.6.7. Dart, Kimya ve Biyoloji Yarışmaları</h3>
+<p>Dart, kimya ve biyoloji yarışmaları daha sınırlı öğrenci grubuna ulaşsa da okulda farklı ilgi alanlarına sahip öğrenciler için değerli fırsatlar sunar. Dart turnuvası sosyal ve eğlenceli rekabet ortamı oluştururken, kimya ve biyoloji yarışmaları akademik merakı destekler. Bu etkinlikler düzenli duyurularla güçlendirilirse katılımın sonraki uygulamalarda 2-3 kat artabileceği değerlendirilmektedir.</p>
+<h3>16.7. Gelişim Alanları ve Riskli Noktalar</h3>
+<p>Katılımcı sayısı düşük olan yarışmalarda duyuru süresi uzatılmalı, sınıf rehber öğretmenleri aracılığıyla öğrenci yönlendirmesi yapılmalıdır.</p>
+<p>Etkinliklere sürekli aynı öğrencilerin katılması yerine, her sınıftan farklı öğrencilerin sorumluluk alması sağlanmalıdır.</p>
+<p>Devamsızlık riski olan öğrenciler sosyal etkinliklere bilinçli şekilde davet edilmeli ve katılım sonrası rehberlik servisi tarafından izlenmelidir.</p>
+<p>Etkinlik sonrası kısa yansıtma formları uygulanarak öğrencilerin “kendimi okula daha ait hissettim mi?” sorusuna verdikleri yanıtlar kayda alınmalıdır.</p>
+<p>Kız ve erkek öğrencilerin etkinlik türlerine göre temsil oranları izlenmeli; düşük kalan alanlarda teşvik edici çalışmalar yapılmalıdır.</p>
+<p>Online etkinliklerde etik kullanım, yapay zeka/motor yardımı yasağı, sportmenlik ve dijital sorumluluk ilkeleri etkinlik öncesinde yazılı olarak açıklanmalıdır.</p>
+<ul><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+<h3>16.8. Yeni Uygulama Önerileri</h3>
+<p>Öneri Uygulama biçimi Beklenen katkı Aidiyet Takip Formu Her etkinlik sonrası 3-5 soruluk kısa öğrenci formu uygulanabilir. Etkinliklerin öğrenci üzerindeki gerçek etkisi ölçülür. Katılım Haritası Sınıf bazında hangi öğrencinin hangi etkinliğe katıldığı işaretlenebilir. Katılımı düşük öğrenciler erken fark edilir. Sessiz Öğrenci Daveti Sosyal olarak içe kapanan veya etkinliklere Yalnızlaşma ve okuldan kopma</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Öneri</th><th>Uygulama Biçimi</th><th>Beklenen Katkı</th></tr></thead><tbody><tr><td>Aidiyet Takip Formu</td><td>Her etkinlik sonrası 3-5 soruluk kısa öğrenci formu uygulanabilir.</td><td>Etkinliklerin öğrenci üzerindeki gerçek etkisi ölçülür.</td></tr><tr><td>Katılım Haritası</td><td>Sınıf bazında hangi öğrencinin hangi etkinliğe katıldığı işaretlenebilir.</td><td>Katılımı düşük öğrenciler erken fark edilir.</td></tr><tr><td>Sessiz Öğrenci Daveti</td><td>Sosyal olarak içe kapanan veya etkinliklere katılmayan öğrenciler küçük görevlerle sürece dahil edilebilir.</td><td>Yalnızlaşma ve okuldan kopma riski azalır.</td></tr></tbody></table></div>
+<p class="muted">Bu bölümde ayrı çıkarılmış fotoğraf bulunmuyor.</p>
+</article>
+<article class="content-section" id="sayfa-29">
+<div class="section-head">
+<span class="page-badge">Sayfa 29 / 29</span>
+<h2>16.9. Karar Maddeleri</h2>
+</div>
+<div class="content-grid">
+<div class="text-panel"><p>Öneri Uygulama biçimi Beklenen katkı katılmayan öğrenciler küçük görevlerle sürece dahil edilebilir. riski azalır. Her Sınıftan Bir Görevli Tören, pano, yarışma ve kulüp duyurularında her sınıftan öğrenciler görevlendirilebilir. Sorumluluk alma ve temsil duygusu güçlenir. Başarı Görünürlük Panosu Akademik, sportif, sanatsal ve sosyal başarılar düzenli panoda paylaşılabilir. Öğrenci emeğinin okul tarafından fark edildiği hissi artar. Dijital Kulüp Duyuru Alanı Satranç turnuvası modeli diğer kulüpler için de web duyurusu/online etkinlik biçiminde genişletilebilir. Okul aidiyeti dijital ortamda da sürdürülür.</p>
+<h3>16.9. Karar Maddeleri</h3>
+<p>Etkinliklerin öğrenci aidiyetine katkısını izlemek amacıyla dönem sonunda “Aidiyet Etki Değerlendirme Formu” uygulanmasına karar verilmiştir.</p>
+<p>Tören, kutlama ve rehberlik çalışmalarının okul geneline ulaşan en güçlü aidiyet uygulamaları olarak sürdürülmesine karar verilmiştir.</p>
+<p>Kültürel gezi, sportif etkinlik, sanatsal-akademik çalışma ve yarışmaların her sınıftan dengeli öğrenci katılımıyla planlanmasına karar verilmiştir.</p>
+<p>Etkinliklere katılımı düşük olan öğrencilerin sınıf rehber öğretmenleri ve rehberlik servisi iş birliğiyle belirlenmesine karar verilmiştir.</p>
+<p>Devamsızlık riski bulunan ve sosyal olarak içe kapanan öğrencilerin uygun sosyal etkinliklere yönlendirilmesine karar verilmiştir.</p>
+<p>Online satranç turnuvası gibi dijital katılım sağlayan etkinliklerin okul aidiyetini destekleyen kulüp çalışmaları kapsamında geliştirilmesine karar verilmiştir.</p>
+<p>Öğrenci başarılarının yalnızca akademik alanda değil; sportif, kültürel, sanatsal, sosyal ve zihinsel alanlarda da görünür kılınmasına karar verilmiştir.</p>
+<p>Etkinlik kayıtlarının yıl sonu rehberlik değerlendirmesinde kullanılmak üzere düzenli arşivlenmesine karar verilmiştir.</p>
+<ul><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+<h3>16.10. Sonuç</h3>
+<p>Okul genelinde yürütülen aidiyet artırıcı çalışmalar, öğrencilerin yalnızca akademik gelişimini değil; sosyal kabul, özgüven, okul kimliği, akran ilişkileri, sorumluluk alma, temsil duygusu ve başarılarının görünür olması gibi çok boyutlu gelişim alanlarını desteklemektedir. 772 öğrencilik okul evreni dikkate alındığında tören/kutlama ve rehberlik çalışmalarının kapsayıcı etkisi; kültürel geziler, sportif faaliyetler, yarışmalar, sanatsal-akademik etkinlikler ve online satranç turnuvasının ise nitelikli ve derinleştirici etkisi olduğu görülmektedir. Bu nedenle aidiyet çalışmaları tek bir etkinliğe indirgenmemeli; yıl boyunca sürdürülen, farklı öğrenci profillerine hitap eden, okul iklimini güçlendiren ve rehberlik servisi tarafından izlenebilen bütüncül bir süreç olarak planlanmalıdır. Etkinlik çeşitliliği artırıldıkça ve katılımı düşük öğrenciler bilinçli biçimde sürece dahil edildikçe, öğrencilerin okula bağlılık düzeyinin, olumlu davranışlarının ve akademik motivasyonlarının güçleneceği değerlendirilmektedir.</p></div>
+
+</div>
+<div class="clean-note">Bu bölümdeki tablo web için yeniden düzenlendi. Telefon ekranında yana kaydırılabilir.</div>
+<div class="report-table-wrap"><table class="report-table"><thead><tr><th>Öneri</th><th>Uygulama Biçimi</th><th>Beklenen Katkı</th></tr></thead><tbody><tr><td>Her Sınıftan Bir Görevli</td><td>Tören, pano, yarışma ve kulüp duyurularında her sınıftan öğrenciler görevlendirilebilir.</td><td>Sorumluluk alma ve temsil duygusu güçlenir.</td></tr><tr><td>Başarı Görünürlük Panosu</td><td>Akademik, sportif, sanatsal ve sosyal başarılar düzenli panoda paylaşılabilir.</td><td>Öğrenci emeğinin okul tarafından fark edildiği hissi artar.</td></tr><tr><td>Dijital Kulüp Duyuru Alanı</td><td>Satranç turnuvası modeli diğer kulüpler için de web duyurusu/online etkinlik biçiminde genişletilebilir.</td><td>Okul aidiyeti dijital ortamda da sürdürülür.</td></tr></tbody></table></div>
+<p class="muted">Bu bölümde ayrı çıkarılmış fotoğraf bulunmuyor.</p>
+</article>
+<div class="footer">Bozyaka Şehit Fethi Bey Anadolu Lisesi • Rehberlik Servisi</div>
+</div>
+</main>
+</div>
+<div class="image-modal" id="imageModal"><button aria-label="Kapat" class="close-modal">×</button><img alt="Büyütülmüş görsel" id="modalImg"/></div>
+<script>
+const links=[...document.querySelectorAll('.nav-link')];
+const sections=[...document.querySelectorAll('.content-section')];
+const sidebar=document.querySelector('.sidebar');
+const overlay=document.querySelector('.overlay');
+const mobileSelect=document.querySelector('#mobileSelect');
+function showSection(id){
+  sections.forEach(s=>s.classList.toggle('active',s.id===id));
+  links.forEach(l=>l.classList.toggle('active',l.dataset.target===id));
+  if(mobileSelect) mobileSelect.value=id;
+  window.scrollTo({top:0,behavior:'smooth'});
+  sidebar.classList.remove('open'); overlay.classList.remove('show');
+}
+links.forEach(l=>l.addEventListener('click',()=>showSection(l.dataset.target)));
+document.querySelector('.menu-btn').addEventListener('click',()=>{sidebar.classList.add('open'); overlay.classList.add('show')});
+overlay.addEventListener('click',()=>{sidebar.classList.remove('open'); overlay.classList.remove('show')});
+if(mobileSelect) mobileSelect.addEventListener('change',e=>showSection(e.target.value));
+showSection('video-galeri');
+const imageModal=document.getElementById('imageModal');
+const modalImg=document.getElementById('modalImg');
+const closeModal=document.querySelector('.close-modal');
+document.querySelectorAll('img.zoomable').forEach(img=>{
+  img.addEventListener('click',function(e){
+    e.preventDefault();
+    if(!imageModal || !modalImg) return;
+    imageModal.classList.add('open');
+    modalImg.src=this.currentSrc || this.src;
+    modalImg.alt=this.alt || 'Büyütülmüş görsel';
+  });
+});
+document.querySelectorAll('.page-preview a,.photo-card a').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+if(closeModal) closeModal.addEventListener('click',()=>imageModal.classList.remove('open'));
+if(imageModal) imageModal.addEventListener('click',e=>{if(e.target===imageModal) imageModal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape' && imageModal) imageModal.classList.remove('open')});
+</script></body>
+</html>
